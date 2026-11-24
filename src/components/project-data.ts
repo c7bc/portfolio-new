@@ -6,7 +6,7 @@ export type Project = {
   url?: string; source?: string; challenge: Copy; architecture: Copy;
   built: Record<Locale, string[]>; gallery: string[]; accent: string;
 };
-export const projects: Project[] = [
+const allProjects: Project[] = [
   {
     id: 'vettano', name: 'Vettano', logo:'/media/brands/vettano.svg', category: {pt:'Jogo social · tempo real',en:'Social game · real time'},
     description: {pt:'Um ateliê onde desenhar vira uma experiência compartilhada. Um mundo em 2.5D, sustentado por uma arquitetura de serviços em Go.',en:'An atelier where drawing becomes a shared experience. A 2.5D world, supported by a Go services architecture.'},
@@ -55,3 +55,6 @@ export const projects: Project[] = [
     built:{pt:['Frontend, backend e ferramentas administrativas.','Fluxos de ofertas, pedidos e comunicação.','Pagamentos e operação técnica.'],en:['Frontend, backend and administrative tools.','Offers, orders and communication flows.','Payments and technical operations.']},gallery:['/media/infinity-order.jpg','/media/infinity-offer.jpg'],
   },
 ];
+
+// Temporarily omit this case from the public portfolio.
+export const projects = allProjects.filter(project => project.id !== 'orvunia');
