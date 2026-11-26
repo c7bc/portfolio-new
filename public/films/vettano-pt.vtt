@@ -1,22 +1,152 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.400
-Vettano. Desenhar, adivinhar e compartilhar.
+00:00:00.030 --> 00:00:02.897
+No Vettano, eu queria fazer um jogo de
+desenho
 
-00:00:02.400 --> 00:00:25.000
-Cliente Godot/C#: home, escolha de tema e modo de jogo.
+00:00:02.972 --> 00:00:05.775
+que desse vontade de ficar no ateliê. Mas
+tem
 
-00:00:25.000 --> 00:00:26.800
-Demonstração local conectada ao backend, com bots controlados.
+00:00:05.850 --> 00:00:08.782
+uma parte do projeto que só aparece
+quando você
 
-00:00:26.800 --> 00:00:33.800
-Entrada na sala local.
+00:00:08.857 --> 00:00:12.108
+entra numa sala: o desenho precisa fazer
+sentido pra
 
-00:00:33.800 --> 00:00:56.800
-Desenho recebido pelo servidor. Reprodução acelerada em 2x.
+00:00:12.183 --> 00:00:13.835
+todo mundo, ao mesmo tempo.
 
-00:00:56.800 --> 00:01:03.300
-Fim da rodada local.
+00:00:13.910 --> 00:00:17.170
+Essa gravação é de uma sessão local do
+protótipo
 
-00:01:03.300 --> 00:01:05.500
-Design, engenharia e produto por Daniel Neri.
+00:00:17.245 --> 00:00:20.643
+em Godot. Primeiro, eu mostro o início do
+cliente.
+
+00:00:20.718 --> 00:00:23.701
+Em vez de cair direto numa partida, a
+pessoa
+
+00:00:23.776 --> 00:00:26.549
+passa pelo ateliê e vê as opções de jogo.
+
+00:00:26.624 --> 00:00:29.189
+Esse é o lugar onde eu cuidei do ritmo
+
+00:00:29.264 --> 00:00:32.663
+da interface, do contraste e de como cada
+controle
+
+00:00:32.738 --> 00:00:35.651
+aparece na tela. Quando eu mudo de tema,
+dá
+
+00:00:35.726 --> 00:00:39.333
+pra ver como a mesma navegação continua
+reconhecível.
+
+00:00:39.408 --> 00:00:41.977
+Agora eu entro na sala local. A partida
+tem
+
+00:00:42.052 --> 00:00:45.605
+estados diferentes, como entrar,
+aguardar, desenhar e ver o
+
+00:00:45.680 --> 00:00:49.110
+resultado. A interface precisa mostrar o
+estado atual sem
+
+00:00:49.185 --> 00:00:52.307
+depender só do que acabou de acontecer no
+computador
+
+00:00:52.382 --> 00:00:55.873
+a partida, o tempo e a comunicação entre
+os participantes.
+
+00:00:55.948 --> 00:00:58.517
+a partida, o tempo e a comunicação entre
+os
+
+00:00:58.592 --> 00:01:01.431
+Nessa rodada, o traço que aparece na tela
+vem
+
+00:01:01.506 --> 00:01:05.057
+de uma sequência registrada no teste. A
+montagem encurta
+
+00:01:05.132 --> 00:01:08.295
+a espera. Esse trecho mostra a partida
+chegando ao
+
+00:01:08.370 --> 00:01:12.245
+desenho e os eventos sendo consumidos
+pela interface enquanto
+
+00:01:12.320 --> 00:01:15.742
+o cronômetro anda. No fim, o resultado
+continua dentro
+
+00:01:15.817 --> 00:01:17.425
+do mesmo contexto da sala.
+
+00:01:17.500 --> 00:01:20.744
+Além desse protótipo, existe um cliente
+web em React
+
+00:01:20.819 --> 00:01:24.255
+e TypeScript no repositório atual, junto
+de serviços em
+
+00:01:24.330 --> 00:01:28.276
+Go. Separei coisas como autenticação,
+lobby, partida e recursos
+
+00:01:28.351 --> 00:01:32.297
+sociais pra poder trabalhar em cada parte
+com responsabilidades
+
+00:01:32.372 --> 00:01:35.297
+mais claras. Um exemplo de cuidado no
+cliente é
+
+00:01:35.372 --> 00:01:37.722
+o chat: se eu abro uma conversa e logo
+
+00:01:37.797 --> 00:01:41.998
+A interface precisa continuar na conversa
+que eu realmente escolhi.
+
+00:01:42.073 --> 00:01:45.700
+A interface precisa continuar na conversa
+que eu realmente
+
+00:01:45.775 --> 00:01:48.616
+Pra mim, esse é o ponto interessante do
+Vettano.
+
+00:01:48.691 --> 00:01:51.774
+Eu posso mexer na comunicação entre os
+serviços, mas
+
+00:01:51.849 --> 00:01:54.689
+também preciso voltar pra tela e conferir
+se uma
+
+00:01:54.764 --> 00:01:57.362
+pessoa entende onde está, o que pode
+fazer e
+
+00:01:57.437 --> 00:02:00.156
+o que acontece quando a rodada termina. O
+jogo
+
+00:02:00.231 --> 00:02:03.436
+é tão bom quanto essas duas partes
+funcionando juntas.

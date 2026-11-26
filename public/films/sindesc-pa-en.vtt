@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:02.654
+For the SINDESC site, I needed to reuse
+an
+
+00:00:02.729 --> 00:00:06.637
+editorial structure that worked in other
+projects while giving
+
+00:00:06.712 --> 00:00:10.300
+people a clear route to information for
+their profession.
+
+00:00:10.375 --> 00:00:13.384
+I’ll show how I organized that in the
+interface.
+
+00:00:13.459 --> 00:00:16.908
+I’ll start with the homepage. It brings
+together news,
+
+00:00:16.983 --> 00:00:20.759
+featured stories, and links to
+information about the union.
+
+00:00:20.834 --> 00:00:24.479
+The featured story gives visibility to
+what matters right
+
+00:00:24.554 --> 00:00:27.873
+now. The publications list lets people go
+beyond the
+
+00:00:27.948 --> 00:00:30.418
+first screen. When I open it, I want to
+
+00:00:30.493 --> 00:00:32.637
+know where I am and how to go back
+
+00:00:32.712 --> 00:00:34.464
+without memorizing the menu.
+
+00:00:34.539 --> 00:00:37.924
+Next I’ll look at documents and contact.
+These are
+
+00:00:37.999 --> 00:00:41.938
+different visits: someone might want to
+read an agreement,
+
+00:00:42.013 --> 00:00:45.052
+while someone else just needs to find out
+how
+
+00:00:45.127 --> 00:00:48.720
+to reach the union. I separated these
+destinations so
+
+00:00:48.795 --> 00:00:52.180
+each person can start with what they
+already know.
+
+00:00:52.255 --> 00:00:55.709
+routes without getting in the way of the
+open page.
+
+00:00:55.784 --> 00:00:58.823
+routes without getting in the way of the
+open
+
+00:00:58.898 --> 00:01:02.631
+I built the frontend with Next.js, React,
+and TypeScript
+
+00:01:02.706 --> 00:01:06.236
+and integrated Payload. The same CMS
+serves two other
+
+00:01:06.311 --> 00:01:09.568
+union sites. That lets us reuse content
+types and
+
+00:01:09.643 --> 00:01:13.581
+components such as lists, media, and
+pages while preserving
+
+00:01:13.656 --> 00:01:17.185
+each site’s identity and placing the
+content where it
+
+00:01:17.260 --> 00:01:20.653
+belongs. This demonstration uses public
+pages only.
+
+00:01:20.728 --> 00:01:24.352
+The main lesson was to treat navigation
+and editing
+
+00:01:24.427 --> 00:01:27.035
+as two parts of the same work. If the
+
+00:01:27.110 --> 00:01:30.878
+team can update content easily but
+workers can’t find
+
+00:01:30.953 --> 00:01:33.996
+the publication, the job is only half
+done.

@@ -1,0 +1,105 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:03.960
+People can come to the Broadcast Workers’
+Union website
+
+00:00:04.035 --> 00:00:06.800
+for a news story or for a document that
+
+00:00:06.875 --> 00:00:10.367
+applies to their job. I worked on that
+interface,
+
+00:00:10.442 --> 00:00:14.372
+from the homepage to the service and
+publication pages.
+
+00:00:14.447 --> 00:00:17.649
+Here’s how they fit into the same
+navigation.
+
+00:00:17.724 --> 00:00:21.147
+On the homepage, featured stories are
+separate from the
+
+00:00:21.222 --> 00:00:24.391
+lists. You can quickly see the latest
+highlight and
+
+00:00:24.466 --> 00:00:27.445
+still open a page with more publications.
+When I
+
+00:00:27.520 --> 00:00:30.243
+open the news area, I move from the
+featured
+
+00:00:30.318 --> 00:00:32.851
+section to a list where I can choose what
+
+00:00:32.926 --> 00:00:36.731
+the same interface, and the wording needs
+to stay consistent.
+
+00:00:36.806 --> 00:00:39.848
+the same interface, and the wording needs
+to stay
+
+00:00:39.923 --> 00:00:44.755
+Then there are the documents. Collective
+bargaining conventions and
+
+00:00:44.830 --> 00:00:49.808
+agreements have separate destinations.
+Someone who already knows what
+
+00:00:49.883 --> 00:00:53.396
+they need can go straight there. Others
+can start
+
+00:00:53.471 --> 00:00:57.936
+where the menu needs to fit without
+making people hunt around.
+
+00:00:58.011 --> 00:01:01.525
+where the menu needs to fit without
+making people
+
+00:01:01.600 --> 00:01:05.419
+I built the site with React, Next.js, and
+TypeScript
+
+00:01:05.494 --> 00:01:09.688
+and integrated it with Payload. The
+content dashboard was
+
+00:01:09.763 --> 00:01:13.807
+shared across three union projects. The
+team could edit
+
+00:01:13.882 --> 00:01:18.825
+change every time. Here I’m showing the
+public part of the website.
+
+00:01:18.900 --> 00:01:22.645
+change every time. Here I’m showing the
+public part
+
+00:01:22.720 --> 00:01:25.919
+For me, the work matters across the full
+journey.
+
+00:01:25.994 --> 00:01:28.658
+A person can see a featured story, open a
+
+00:01:28.733 --> 00:01:32.066
+publication, go back to the documents,
+and find the
+
+00:01:32.141 --> 00:01:35.741
+service they need. The people maintaining
+the page know
+
+00:01:35.816 --> 00:01:37.679
+where to manage that content.

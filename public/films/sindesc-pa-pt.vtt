@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:03.158
+No site do SINDESC, eu precisava
+aproveitar uma estrutura
+
+00:00:03.233 --> 00:00:06.023
+editorial que já fazia sentido em outros
+projetos e
+
+00:00:06.098 --> 00:00:10.012
+informações da categoria. Vou mostrar
+como organizei isso na interface.
+
+00:00:10.087 --> 00:00:13.384
+informações da categoria. Vou mostrar
+como organizei isso na
+
+00:00:13.459 --> 00:00:17.063
+Começo pela página inicial. Ela reúne
+notícias, destaques e
+
+00:00:17.138 --> 00:00:20.556
+links para as áreas institucionais. O
+destaque serve pra
+
+00:00:20.631 --> 00:00:24.049
+dar visibilidade ao que importa naquele
+momento. A lista
+
+00:00:24.124 --> 00:00:27.042
+de publicações fica ali pra pessoa poder
+ir além
+
+00:00:27.117 --> 00:00:29.911
+do que está na primeira tela. Quando abro
+essa
+
+00:00:29.986 --> 00:00:32.718
+área, eu quero saber onde estou e como
+volto,
+
+00:00:32.793 --> 00:00:34.464
+sem precisar decorar o menu.
+
+00:00:34.539 --> 00:00:38.027
+Na sequência, eu passo pelos documentos e
+pelo contato.
+
+00:00:38.102 --> 00:00:41.461
+São visitas bem diferentes: alguém pode
+querer ler um
+
+00:00:41.536 --> 00:00:45.413
+acordo, enquanto outra pessoa só precisa
+descobrir como falar
+
+00:00:45.488 --> 00:00:48.976
+com o sindicato. Eu separei esses
+destinos na navegação
+
+00:00:49.051 --> 00:00:51.826
+pra cada pessoa começar pelo que já sabe.
+No
+
+00:00:51.901 --> 00:00:55.843
+celular, o menu precisa oferecer esses
+caminhos sem atrapalhar
+
+00:00:55.918 --> 00:00:58.823
+a leitura do conteúdo que a pessoa tem
+aberto.
+
+00:00:58.898 --> 00:01:01.895
+Fiz o frontend em Next.js, React e
+TypeScript e
+
+00:01:01.970 --> 00:01:04.444
+integrei com o Payload. O CMS é o mesmo
+
+00:01:04.519 --> 00:01:07.712
+que atende os outros dois sites
+sindicais. Isso dá
+
+00:01:07.787 --> 00:01:11.634
+pra aproveitar tipos de conteúdo e
+componentes, como listas,
+
+00:01:11.709 --> 00:01:14.967
+mídia e páginas, mantendo a identidade de
+cada site
+
+00:01:15.042 --> 00:01:17.712
+e o lugar certo onde o conteúdo aparece.
+A
+
+00:01:17.787 --> 00:01:20.653
+demonstração usa somente as páginas
+públicas.
+
+00:01:20.728 --> 00:01:24.220
+O principal aprendizado foi tratar
+navegação e edição como
+
+00:01:24.295 --> 00:01:27.232
+partes do mesmo trabalho. Se a equipe
+atualiza um
+
+00:01:27.307 --> 00:01:31.229
+conteúdo com facilidade, mas o
+trabalhador não consegue encontrar
+
+00:01:31.304 --> 00:01:33.996
+a publicação, o fluxo ainda está pela
+metade.

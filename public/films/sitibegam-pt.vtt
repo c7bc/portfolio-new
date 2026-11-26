@@ -1,0 +1,114 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:02.611
+Eu trabalhei no site do SITIBEGAM como um
+dos
+
+00:00:02.686 --> 00:00:06.565
+três projetos sindicais ligados a uma
+base editorial compartilhada.
+
+00:00:06.640 --> 00:00:09.162
+O objetivo era dar um caminho claro pra
+quem
+
+00:00:09.237 --> 00:00:12.821
+chega procurando uma notícia, um
+documento ou atendimento. Vou
+
+00:00:12.896 --> 00:00:16.244
+passar pela interface pública pra mostrar
+como isso ficou.
+
+00:00:16.319 --> 00:00:19.106
+Na home, os destaques dão um ponto de
+entrada.
+
+00:00:19.181 --> 00:00:21.782
+A página também tem listas e links pra
+quem
+
+00:00:21.857 --> 00:00:25.204
+veio resolver algo específico. Eu passo
+da abertura pra
+
+00:00:25.279 --> 00:00:27.755
+área de notícias e depois abro a parte de
+
+00:00:27.830 --> 00:00:30.866
+serviços. O importante é a pessoa
+distinguir o que
+
+00:00:30.941 --> 00:00:33.355
+é informação pra ler do que é um caminho
+
+00:00:33.430 --> 00:00:34.786
+pra fazer alguma coisa.
+
+00:00:34.861 --> 00:00:38.561
+Tem também uma diferença entre procurar
+documentos e procurar
+
+00:00:38.636 --> 00:00:41.779
+atendimento. Um usuário pode já saber que
+precisa de
+
+00:00:41.854 --> 00:00:44.811
+uma convenção e ir direto por esse
+caminho. Outro
+
+00:00:44.886 --> 00:00:47.720
+pode começar pelos serviços e só depois
+achar a
+
+00:00:47.795 --> 00:00:50.567
+página de contato. Por isso, eu gosto de
+olhar
+
+00:00:50.642 --> 00:00:54.094
+celular. O espaço muda, mas a tarefa da
+pessoa é a mesma.
+
+00:00:54.169 --> 00:00:56.941
+celular. O espaço muda, mas a tarefa da
+pessoa
+
+00:00:57.016 --> 00:01:01.115
+Na implementação, usei React, Next.js,
+TypeScript e Tailwind. Os
+
+00:01:01.190 --> 00:01:05.485
+sites conversam com um Payload
+compartilhado. A estrutura editorial
+
+00:01:05.560 --> 00:01:09.203
+reaproveitada ajuda a dar consistência às
+páginas, e cada
+
+00:01:09.278 --> 00:01:12.725
+sindicato tem sua própria interface e
+seus caminhos de
+
+00:01:12.800 --> 00:01:16.443
+navegação. Aqui eu estou mostrando a
+leitura e navegação.
+
+00:01:16.518 --> 00:01:20.487
+Os formulários aparecem como parte da
+experiência pública, sem
+
+00:01:20.562 --> 00:01:23.292
+enviar dados de ninguém durante a
+gravação.
+
+00:01:23.367 --> 00:01:25.898
+Pra esse projeto, um bom resultado é a
+pessoa
+
+00:01:25.973 --> 00:01:29.663
+ou documento sem ficar adivinhando em que
+parte do site ele está.
+
+00:01:29.738 --> 00:01:32.559
+ou documento sem ficar adivinhando em que
+parte do

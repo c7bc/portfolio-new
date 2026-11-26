@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:03.328
+I worked on the SITIBEGAM website, one of
+three
+
+00:00:03.403 --> 00:00:07.490
+union projects connected to a shared
+editorial system. The
+
+00:00:07.565 --> 00:00:10.647
+goal was a clear path for anyone looking
+for
+
+00:00:10.722 --> 00:00:13.876
+a story, a document, or help. Here’s how
+that
+
+00:00:13.951 --> 00:00:16.244
+turned out on the public website.
+
+00:00:16.319 --> 00:00:19.603
+On the homepage, featured stories provide
+a place to
+
+00:00:19.678 --> 00:00:22.446
+start. The page also has lists and links
+for
+
+00:00:22.521 --> 00:00:25.483
+people with a specific task. I’ll move
+from the
+
+00:00:25.558 --> 00:00:28.584
+opening screen to news and then open
+services. I
+
+00:00:28.659 --> 00:00:32.073
+want users to tell the difference between
+something to
+
+00:00:32.148 --> 00:00:34.786
+read and a path to getting something
+done.
+
+00:00:34.861 --> 00:00:38.364
+Looking for a document is different from
+looking for
+
+00:00:38.439 --> 00:00:41.529
+help. One user may know they need a
+collective
+
+00:00:41.604 --> 00:00:45.382
+convention and go straight there. Another
+may start with
+
+00:00:45.457 --> 00:00:48.960
+services and only then find the contact
+page. That’s
+
+00:00:49.035 --> 00:00:51.987
+why I look at the same navigation on
+desktop
+
+00:00:52.062 --> 00:00:55.289
+and on a phone. The available space
+changes, but
+
+00:00:55.364 --> 00:00:56.941
+the task stays the same.
+
+00:00:57.016 --> 00:01:01.246
+I used React, Next.js, TypeScript, and
+Tailwind. The sites
+
+00:01:01.321 --> 00:01:05.625
+connect to a shared Payload instance.
+Reusing the editorial
+
+00:01:05.700 --> 00:01:09.857
+structure helps keep pages consistent,
+and each union has
+
+00:01:09.932 --> 00:01:14.236
+its own interface and navigation paths.
+I’m showing reading
+
+00:01:14.311 --> 00:01:19.358
+public interface, and I don’t submit
+anyone’s data in this recording.
+
+00:01:19.433 --> 00:01:23.292
+public interface, and I don’t submit
+anyone’s data in
+
+00:01:23.367 --> 00:01:26.922
+For this project, a good result is
+getting from
+
+00:01:26.997 --> 00:01:30.937
+the homepage to a service or document
+without having
+
+00:01:31.012 --> 00:01:32.559
+to guess where it is.

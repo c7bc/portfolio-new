@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:03.328
+Quando alguém chega ao site do Sindicato
+dos Radialistas,
+
+00:00:03.403 --> 00:00:06.109
+pode vir por uma notícia, mas também pode
+estar
+
+00:00:06.184 --> 00:00:10.074
+procurando um documento da categoria. Eu
+trabalhei nessa interface,
+
+00:00:10.149 --> 00:00:12.856
+da página inicial até os caminhos de
+serviços e
+
+00:00:12.931 --> 00:00:16.525
+publicações. Neste vídeo, vou mostrar
+como essas coisas entram
+
+00:00:16.600 --> 00:00:17.649
+na mesma navegação.
+
+00:00:17.724 --> 00:00:20.991
+Na abertura, as notícias em destaque
+ficam separadas das
+
+00:00:21.066 --> 00:00:23.676
+listas. Assim, dá pra bater o olho no
+assunto
+
+00:00:23.751 --> 00:00:26.481
+mais recente e também seguir pra uma
+página com
+
+00:00:26.556 --> 00:00:29.584
+mais publicações. Quando eu abro a área
+de notícias,
+
+00:00:29.659 --> 00:00:32.150
+saio da vitrine inicial e chego a uma
+lista
+
+00:00:32.225 --> 00:00:34.955
+onde consigo escolher o que quero ler.
+São dois
+
+00:00:35.030 --> 00:00:38.655
+momentos diferentes da mesma interface, e
+eles precisam manter
+
+00:00:38.730 --> 00:00:39.848
+o mesmo vocabulário.
+
+00:00:39.923 --> 00:00:43.715
+Também tem a organização dos documentos.
+Convenção coletiva e
+
+00:00:43.790 --> 00:00:47.644
+acordo coletivo aparecem como destinos
+separados. Quem já sabe
+
+00:00:47.719 --> 00:00:50.306
+o que procura pode ir direto por ali.
+Quem
+
+00:00:50.381 --> 00:00:53.475
+ainda não sabe pode começar pela área de
+serviços.
+
+00:00:53.550 --> 00:00:57.025
+No celular, essa distinção fica ainda
+mais importante: a
+
+00:00:57.100 --> 00:01:00.130
+navegação precisa caber sem que a pessoa
+tenha de
+
+00:01:00.205 --> 00:01:01.525
+procurar o tempo todo.
+
+00:01:01.600 --> 00:01:04.157
+Por baixo disso, eu fiz o site com React,
+
+00:01:04.232 --> 00:01:07.623
+Next.js e TypeScript, com uma integração
+ao Payload. O
+
+00:01:07.698 --> 00:01:11.924
+painel de conteúdo foi compartilhado
+entre três projetos sindicais.
+
+00:01:11.999 --> 00:01:14.941
+A ideia era deixar a equipe editar os
+materiais
+
+00:01:15.016 --> 00:01:18.279
+pelo CMS, sem precisar pedir uma
+alteração no código
+
+00:01:18.354 --> 00:01:21.104
+pra cada atualização. O que eu mostro
+aqui é
+
+00:01:21.179 --> 00:01:22.645
+a parte pública do site.
+
+00:01:22.720 --> 00:01:25.626
+Pra mim, o valor desse trabalho está no
+caminho
+
+00:01:25.701 --> 00:01:28.861
+todo. A pessoa pode chegar pelo destaque,
+abrir uma
+
+00:01:28.936 --> 00:01:32.604
+publicação, voltar para os documentos e
+encontrar o serviço
+
+00:01:32.679 --> 00:01:35.268
+que precisa. E quem mantém a página tem
+um
+
+00:01:35.343 --> 00:01:37.679
+lugar definido pra cuidar do conteúdo.

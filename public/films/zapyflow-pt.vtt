@@ -1,16 +1,158 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.400
-Zapyflow. Conversas, agentes e automação.
+00:00:00.030 --> 00:00:03.885
+ZapyFlow existe pra resolver uma pergunta
+simples. Chegou uma
 
-00:00:02.400 --> 00:00:15.700
-Gravação do editor visual e das configurações de canal.
+00:00:03.960 --> 00:00:07.170
+mensagem no WhatsApp. O que acontece daí
+até alguém
 
-00:00:15.700 --> 00:00:17.500
-Configuração de agentes e agendamentos.
+00:00:07.245 --> 00:00:08.394
+atender de verdade?
 
-00:00:17.500 --> 00:00:36.350
-Navegação real em um agente de demonstração, sem publicar alterações.
+00:00:08.469 --> 00:00:11.395
+Eu vou mostrar o caminho pelo painel,
+começando no
 
-00:00:36.350 --> 00:00:38.550
-Design, engenharia e produto por Daniel Neri.
+00:00:11.470 --> 00:00:14.037
+agente. Na tela de criação, eu explico o
+que
+
+00:00:14.112 --> 00:00:16.618
+o negócio faz e quais tarefas quero que
+ele
+
+00:00:16.693 --> 00:00:19.620
+assuma. Dá pra escrever, mandar um áudio
+ou anexar
+
+00:00:19.695 --> 00:00:23.042
+material. Aqui eu uso informações
+fictícias pra mostrar o
+
+00:00:23.117 --> 00:00:25.923
+fluxo sem misturar dados de cliente. Na
+etapa de
+
+00:00:25.998 --> 00:00:29.105
+configuração, posso revisar a função do
+agente e como
+
+00:00:29.180 --> 00:00:31.926
+ele vai se comunicar. Se o contexto
+deixar algo
+
+00:00:32.001 --> 00:00:35.468
+importante em aberto, a criação pode
+pedir mais informações
+
+00:00:35.543 --> 00:00:36.609
+antes de continuar.
+
+00:00:36.684 --> 00:00:39.664
+Depois eu passo pela base de
+conhecimento. Um agente
+
+00:00:39.739 --> 00:00:43.483
+de atendimento precisa consultar
+informações de serviço, regras e
+
+00:00:43.558 --> 00:00:47.420
+respostas frequentes. Então vale separar
+isso das instruções gerais
+
+00:00:47.495 --> 00:00:50.710
+de como ele deve conversar. Posso
+adicionar materiais na
+
+00:00:50.785 --> 00:00:53.589
+interface e revisar o que entrou, antes
+de testar
+
+00:00:53.664 --> 00:00:56.821
+uma pergunta que um cliente realmente
+faria. Eu prefiro
+
+00:00:56.896 --> 00:01:00.170
+fazer esse primeiro teste na prévia, onde
+consigo ajustar
+
+00:01:00.245 --> 00:01:02.285
+o agente antes de associar um canal.
+
+00:01:02.360 --> 00:01:05.261
+Em seguida, vem o WhatsApp. O canal
+representa o
+
+00:01:05.336 --> 00:01:08.112
+número pelo qual a conversa chega. O
+agente se
+
+00:01:08.187 --> 00:01:10.777
+liga a esse canal e conduz o atendimento
+de
+
+00:01:10.852 --> 00:01:13.690
+acordo com o que foi configurado. Uma
+parte que
+
+00:01:13.765 --> 00:01:16.232
+eu gosto de mostrar é a resposta por voz:
+
+00:01:16.307 --> 00:01:19.455
+quando essa opção está ativada, o agente
+pode enviar
+
+00:01:19.530 --> 00:01:22.864
+áudio no WhatsApp. Nos exemplos que têm
+preço, endereço
+
+00:01:22.939 --> 00:01:25.591
+ou link, o texto continua útil porque dá
+pra
+
+00:01:25.666 --> 00:01:27.203
+copiar e consultar depois.
+
+00:01:27.278 --> 00:01:30.827
+Também existe o editor visual. Aqui eu
+monto caminhos
+
+00:01:30.902 --> 00:01:34.724
+diferentes pra perguntas diferentes e
+consigo ver o fluxo
+
+00:01:34.799 --> 00:01:38.075
+antes de colocar na operação. Isso
+resolve bem os
+
+00:01:38.150 --> 00:01:40.741
+casos em que a equipe quer prever o que
+
+00:01:40.816 --> 00:01:42.314
+acontece em cada etapa.
+
+00:01:42.389 --> 00:01:45.108
+Por último, tem a parte humana. Quando o
+atendimento
+
+00:01:45.183 --> 00:01:47.902
+precisa passar pra alguém da equipe, o
+painel mostra
+
+00:01:47.977 --> 00:01:50.750
+a conversa que já aconteceu. Assim, a
+pessoa consegue
+
+00:01:50.825 --> 00:01:54.028
+continuar do ponto certo. Foi pensando
+nesse caminho completo
+
+00:01:54.103 --> 00:01:57.520
+que construí a ZapyFlow: mensagem
+chegando, resposta com contexto
+
+00:01:57.595 --> 00:01:59.831
+e espaço pra equipe entrar quando
+precisar.

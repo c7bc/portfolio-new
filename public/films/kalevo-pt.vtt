@@ -1,0 +1,130 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:02.848
+Kalevo foi um projeto de eventos e
+ingressos em
+
+00:00:02.923 --> 00:00:05.741
+que eu cuidei da parte técnica. A jornada
+tinha
+
+00:00:05.816 --> 00:00:08.818
+duas pontas: ajudar alguém a encontrar um
+evento e
+
+00:00:08.893 --> 00:00:12.080
+dar à equipe ferramentas pra organizar o
+que acontece
+
+00:00:12.155 --> 00:00:14.911
+depois. Aqui eu mostro o que está
+acessível na
+
+00:00:14.986 --> 00:00:18.727
+versão pública. Esta gravação registra a
+interface, sem compra
+
+00:00:18.802 --> 00:00:20.081
+ou operação comercial.
+
+00:00:20.156 --> 00:00:23.443
+Na página inicial, a pessoa pode explorar
+próximos shows,
+
+00:00:23.518 --> 00:00:27.217
+olhar categorias e conhecer artistas e
+produtores. Tem diferença
+
+00:00:27.292 --> 00:00:29.812
+entre chegar com um evento em mente e
+chegar
+
+00:00:29.887 --> 00:00:32.584
+só querendo descobrir o que tem. Eu
+organizei a
+
+00:00:32.659 --> 00:00:36.005
+entrada pra comportar esses dois jeitos
+de navegar. Quando
+
+00:00:36.080 --> 00:00:38.540
+passo pelos cards e perfis, dá pra ver
+como
+
+00:00:38.615 --> 00:00:41.961
+um mesmo site usa listas pra apresentar
+coisas diferentes.
+
+00:00:42.036 --> 00:00:45.835
+Outra parte do trabalho foi separar a
+descoberta de
+
+00:00:45.910 --> 00:00:49.784
+eventos da operação. O projeto tem fluxos
+de gestão,
+
+00:00:49.859 --> 00:00:54.038
+ingressos e controle de acesso. No
+código, existem peças
+
+00:00:54.113 --> 00:00:58.291
+pra essas áreas, incluindo validação por
+QR e integração
+
+00:00:58.366 --> 00:01:01.481
+de mídia. Nesta gravação eu vou até onde
+a
+
+00:01:01.556 --> 00:01:05.431
+parte pública permite. O painel privado e
+a operação
+
+00:01:05.506 --> 00:01:08.469
+de pagamento são outra etapa do produto.
+
+00:01:08.544 --> 00:01:11.253
+Na parte técnica, eu usei Next.js e
+TypeScript. O
+
+00:01:11.328 --> 00:01:14.036
+projeto também tem GraphQL e ações no
+servidor em
+
+00:01:14.111 --> 00:01:16.991
+alguns fluxos, além de integração com
+Supabase e Mux
+
+00:01:17.066 --> 00:01:20.002
+em partes diferentes do sistema. A
+decisão era manter
+
+00:01:20.077 --> 00:01:23.353
+cada responsabilidade numa camada clara:
+a página explica o
+
+00:01:23.428 --> 00:01:26.251
+que está acontecendo, os dados sustentam
+o estado e
+
+00:01:26.326 --> 00:01:29.489
+as ações protegidas ficam atrás das suas
+próprias regras.
+
+00:01:29.564 --> 00:01:32.244
+O que me interessa nesse case é
+justamente a
+
+00:01:32.319 --> 00:01:35.375
+diferença entre fazer uma home bonita e
+desenhar a
+
+00:01:35.450 --> 00:01:39.320
+jornada inteira. Descoberta, ingresso,
+equipe e acesso precisam
+
+00:01:39.395 --> 00:01:42.326
+conversar entre si, porque é tudo parte
+do mesmo
+
+00:01:42.401 --> 00:01:44.079
+evento pra quem está usando.

@@ -1,22 +1,150 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:02.400
-Vettano. Draw, guess and share.
+00:00:00.030 --> 00:00:02.744
+I wanted Vettano to be a drawing game
+that
 
-00:00:02.400 --> 00:00:25.000
-Godot/C# client: home, themes and game modes.
+00:00:02.819 --> 00:00:05.600
+made people want to stay in the studio.
+But
 
-00:00:25.000 --> 00:00:26.800
-Local demo connected to the backend, with controlled bots.
+00:00:05.675 --> 00:00:08.389
+there’s a part of the project you only
+see
 
-00:00:26.800 --> 00:00:33.800
-Entering the local room.
+00:00:08.464 --> 00:00:11.178
+once you join a room. The drawing needs
+to
 
-00:00:33.800 --> 00:00:56.800
-Drawing received from the server. Playback accelerated to 2x.
+00:00:11.253 --> 00:00:13.835
+make sense to everyone at the same time.
 
-00:00:56.800 --> 00:01:03.300
-End of the local round.
+00:00:13.910 --> 00:00:17.113
+This recording is from a local session of
+the
 
-00:01:03.300 --> 00:01:05.500
-Design, engineering and product by Daniel Neri.
+00:00:17.188 --> 00:00:21.120
+Godot prototype. First, here’s the start
+of the client.
+
+00:00:21.195 --> 00:00:25.200
+Instead of dropping straight into a
+match, players enter
+
+00:00:25.275 --> 00:00:28.405
+the studio and see the game options. This
+is
+
+00:00:28.480 --> 00:00:32.412
+where I worked on the interface’s rhythm,
+contrast, and
+
+00:00:32.487 --> 00:00:36.128
+the way each control appears. When I
+change themes,
+
+00:00:36.203 --> 00:00:39.333
+you can still recognize the same
+navigation.
+
+00:00:39.408 --> 00:00:42.013
+Now I’m entering the local room. A match
+has
+
+00:00:42.088 --> 00:00:46.154
+different states: joining, waiting,
+drawing, and seeing the results.
+
+00:00:46.229 --> 00:00:49.382
+The interface needs to show the current
+state without
+
+00:00:49.457 --> 00:00:52.427
+relying only on what just happened on one
+player’s
+
+00:00:52.502 --> 00:00:55.350
+computer. On the server, we need to
+maintain the
+
+00:00:55.425 --> 00:00:58.517
+match, the timer, and communication
+between players.
+
+00:00:58.592 --> 00:01:01.531
+In this round, the stroke you see comes
+from
+
+00:01:01.606 --> 00:01:05.231
+a sequence recorded during the test. The
+edit shortens
+
+00:01:05.306 --> 00:01:08.519
+the wait. This clip shows the match
+reaching the
+
+00:01:08.594 --> 00:01:12.493
+drawing stage and the interface receiving
+events while the
+
+00:01:12.568 --> 00:01:15.439
+timer runs. At the end, the result stays
+in
+
+00:01:15.514 --> 00:01:17.425
+the context of the same room.
+
+00:01:17.500 --> 00:01:21.244
+In addition to this prototype, the
+current repository has
+
+00:01:21.319 --> 00:01:24.327
+a React and TypeScript web client backed
+by Go
+
+00:01:24.402 --> 00:01:28.615
+services. I split areas like
+authentication, the lobby, matches,
+
+00:01:28.690 --> 00:01:32.300
+and social features so each has a clear
+responsibility.
+
+00:01:32.375 --> 00:01:35.047
+One example on the client is the chat. If
+
+00:01:35.122 --> 00:01:38.799
+I open a conversation and immediately
+click another one,
+
+00:01:38.874 --> 00:01:42.484
+the older response can arrive late. The
+interface needs
+
+00:01:42.559 --> 00:01:45.700
+to stay on the conversation I actually
+selected.
+
+00:01:45.775 --> 00:01:48.874
+That’s what I find interesting about
+Vettano. I can
+
+00:01:48.949 --> 00:01:52.297
+work on communication between services,
+but I also need
+
+00:01:52.372 --> 00:01:54.910
+to go back to the screen and check
+whether
+
+00:01:54.985 --> 00:01:58.022
+a player understands where they are, what
+they can
+
+00:01:58.097 --> 00:02:00.698
+do, and what happens when a round ends.
+The
+
+00:02:00.773 --> 00:02:03.436
+game depends on both parts working
+together.

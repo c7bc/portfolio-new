@@ -1,0 +1,117 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:02.889
+Kalevo was an events and ticketing
+project where I
+
+00:00:02.964 --> 00:00:06.234
+was responsible for the engineering.
+There were two sides
+
+00:00:06.309 --> 00:00:09.167
+to the journey: helping someone find an
+event, and
+
+00:00:09.242 --> 00:00:12.219
+giving the team tools to organize what
+happens next.
+
+00:00:12.294 --> 00:00:15.387
+I’ll show what’s available in the public
+version. This
+
+00:00:15.462 --> 00:00:18.908
+recording documents the interface, with
+no purchases or live
+
+00:00:18.983 --> 00:00:20.081
+commercial activity.
+
+00:00:20.156 --> 00:00:23.728
+On the homepage, users can explore
+upcoming shows, browse
+
+00:00:23.803 --> 00:00:27.758
+categories, and discover artists and
+organizers. Coming in with
+
+00:00:27.833 --> 00:00:30.701
+an event in mind is different from just
+seeing
+
+00:00:30.776 --> 00:00:34.028
+what’s on. I designed the entry point to
+accommodate
+
+00:00:34.103 --> 00:00:37.035
+both. As I move through the cards and
+profiles,
+
+00:00:37.110 --> 00:00:39.658
+you can see how one website uses lists to
+
+00:00:39.733 --> 00:00:41.961
+show different kinds of information.
+
+00:00:42.036 --> 00:00:46.138
+Another part of the work was separating
+event discovery
+
+00:00:46.213 --> 00:00:51.455
+from operations. The project includes
+management, ticketing, and entry
+
+00:00:51.530 --> 00:00:55.861
+flows. The code contains pieces for those
+areas, including
+
+00:00:55.936 --> 00:01:00.342
+QR validation and media integration. This
+recording goes as
+
+00:01:00.417 --> 00:01:04.747
+and payment operations are a separate
+part of the product.
+
+00:01:04.822 --> 00:01:08.469
+and payment operations are a separate
+part of the
+
+00:01:08.544 --> 00:01:11.822
+I used Next.js and TypeScript. The
+project also uses
+
+00:01:11.897 --> 00:01:15.433
+GraphQL and server actions for some
+flows, with Supabase
+
+00:01:15.508 --> 00:01:18.914
+and Mux integrations in different parts
+of the system.
+
+00:01:18.989 --> 00:01:21.687
+The decision was to give each layer a
+clear
+
+00:01:21.762 --> 00:01:26.136
+responsibility: the page explains what’s
+happening, the data supports
+
+00:01:26.211 --> 00:01:29.489
+state, and protected actions follow their
+own rules.
+
+00:01:29.564 --> 00:01:33.553
+I’m interested in the difference between
+making an attractive
+
+00:01:33.628 --> 00:01:37.883
+homepage and designing the whole journey.
+Discovery, tickets, the
+
+00:01:37.958 --> 00:01:41.547
+are all part of the same event for the
+person using it.
+
+00:01:41.622 --> 00:01:44.079
+are all part of the same event for the
