@@ -30,16 +30,18 @@ const allProjects: Project[] = [
     built:{pt:['Painel de atendimento, CRM e editor visual de fluxos.','Backend, integrações de mensagens e agentes de IA.','Deploy, monitoramento e operação técnica do produto.'],en:['Support dashboard, CRM and visual flow editor.','Backend, messaging integrations and AI agents.','Deployment, monitoring and technical operations.']},
     gallery:['/media/cinema/zapyflow-conversation.webp','/media/cinema/zapyflow-channels.webp'],
   },
+  /* Orvunia — restore the approved assets from the private export before uncommenting.
   {
     id:'orvunia',name:'Orvunia', logo:'/media/brands/orvunia.svg',category:{pt:'Desktop · IA contextual',en:'Desktop · contextual AI'},
     description:{pt:'Uma camada de assistência ao lado da conversa. Experiência desktop que reúne contexto, transcrição e modelos de IA.',en:'An assistance layer alongside the conversation. A desktop experience bringing context, transcription and AI models together.'},
     status:{pt:'No ar · código aberto',en:'Live · open source'},role:{pt:'Produto próprio · design e engenharia',en:'Independent product · design & engineering'},
-    stack:['TypeScript','Bun','Elysia','SQLite','PostgreSQL','LLMs'],image:'/media/cinema/orvunia-poster.webp',film:'/films/orvunia.mp4',duration:'00:42',url:'https://orvunia.com',source:'https://github.com/c7bc/orvunia',accent:'#93cbb5',
+    stack:['TypeScript','Bun','Elysia','SQLite','PostgreSQL','LLMs'],image:'/media/cases/orvunia-capa.webp',film:'/films/orvunia.mp4',duration:'01:31',url:'https://orvunia.com',source:'https://github.com/c7bc/orvunia',accent:'#93cbb5',
     challenge:{pt:'Reunir contexto e assistência em uma interface desktop leve, sem transformar a conversa em uma tela de configurações.',en:'Bring context and assistance into a focused desktop interface without turning the conversation into a settings screen.'},
     architecture:{pt:'A experiência reúne transcrição, contexto de conversas, respostas e histórico. O ecossistema usa TypeScript/Bun, APIs em Elysia, SQLite e PostgreSQL em seus respectivos componentes. O núcleo público e os serviços cloud têm responsabilidades distintas.',en:'The experience combines transcription, conversation context, responses and history. The ecosystem uses TypeScript/Bun, Elysia APIs, SQLite and PostgreSQL across its components. The public core and cloud services have distinct responsibilities.'},
     built:{pt:['Experiência desktop, onboarding e configurações.','Integração de modelos de IA e contexto de conversas.','Organização entre núcleo público e serviços cloud.'],en:['Desktop experience, onboarding and preferences.','AI model and conversation-context integration.','Separation of the public core and cloud services.']},
     gallery:['/media/cinema/orvunia-home.webp','/media/cinema/orvunia-settings.webp'],
   },
+  */
   {
     id:'kalevo',name:'Kalevo', logo:'/media/brands/kalevo.svg',category:{pt:'Eventos · ingressos',en:'Events · ticketing'},
     description:{pt:'Da descoberta do evento ao controle de acesso. Plataforma de ingressos, gestão e streaming, antes chamada Bregashow.',en:'From discovering an event to entry control. A ticketing, management and streaming platform, formerly Bregashow.'},
@@ -51,7 +53,7 @@ const allProjects: Project[] = [
   {
     id:'infinity',name:'Infinity Boost', logo:'/media/brands/infinity.svg',category:{pt:'Marketplace · jogos',en:'Marketplace · games'},
     description:{pt:'Ofertas, pedidos, pagamentos e conversas em um marketplace de serviços para jogos.',en:'Offers, orders, payments and conversations in a marketplace for gaming services.'},
-    status:{pt:'Projeto comercial encerrado',en:'Commercial project discontinued'},role:{pt:'Sócio · toda a parte técnica',en:'Partner · full technical responsibility'},stack:['Next.js','Go / Gin','PostgreSQL','WebSocket','Stripe'],image:'/media/infinity-home.jpg',accent:'#b7c7ec',
+    status:{pt:'Projeto comercial encerrado',en:'Commercial project discontinued'},role:{pt:'Sócio · toda a parte técnica',en:'Partner · full technical responsibility'},stack:['Next.js','Go / Gin','PostgreSQL','WebSocket','Stripe'],image:'/media/cases/infinity-capa.webp',film:'/films/infinity.mp4',duration:'01:39',accent:'#b7c7ec',
     challenge:{pt:'Conectar compradores e prestadores ao longo da negociação e da entrega de um serviço.',en:'Connect buyers and providers throughout the negotiation and delivery of a service.'},
     architecture:{pt:'Frontend Next.js e API Go/Gin. PostgreSQL para persistência, WebSocket para comunicação e Stripe para pagamentos. As capturas registram o produto construído, sem representar operação atual.',en:'Next.js frontend and Go/Gin API. PostgreSQL persistence, WebSocket communication and Stripe payments. The captures document the built product, without implying current operations.'},
     built:{pt:['Frontend, backend e ferramentas administrativas.','Fluxos de ofertas, pedidos e comunicação.','Pagamentos e operação técnica.'],en:['Frontend, backend and administrative tools.','Offers, orders and communication flows.','Payments and technical operations.']},gallery:['/media/infinity-order.jpg','/media/infinity-offer.jpg'],
@@ -262,6 +264,8 @@ const allProjects: Project[] = [
   },
   {
     "id": "bolao-online",
+    "film": "/films/bolao-online.mp4",
+    "duration": "01:31",
     "name": "Bolão Online",
     "logo": "/media/cases/bolao-online-capa.webp",
     "category": {
@@ -330,6 +334,8 @@ const allProjects: Project[] = [
   },
   {
     "id": "loanshark",
+    "film": "/films/loanshark.mp4",
+    "duration": "01:31",
     "name": "LoanShark",
     "logo": "/media/cases/loanshark-capa.webp",
     "category": {
@@ -399,6 +405,8 @@ const allProjects: Project[] = [
   },
   {
     "id": "libertycoin",
+    "film": "/films/libertycoin.mp4",
+    "duration": "01:31",
     "name": "LibertyCoin",
     "logo": "/media/cases/libertycoin-capa.webp",
     "category": {
@@ -467,6 +475,8 @@ const allProjects: Project[] = [
   },
   {
     "id": "tradeping",
+    "film": "/films/tradeping.mp4",
+    "duration": "01:31",
     "name": "TradePing / TradingAlive",
     "logo": "/media/cases/tradeping-capa.webp",
     "category": {
@@ -534,7 +544,217 @@ const allProjects: Project[] = [
       ]
     ]
   },
+  {
+    "id": "georank",
+    "film": "/films/georank.mp4",
+    "duration": "01:31",
+    "name": "GeoRank",
+    "logo": "/media/cases/georank-capa.webp",
+    "category": {
+      "pt": "Freelance · monitoramento de visibilidade",
+      "en": "Freelance · visibility monitoring"
+    },
+    "description": {
+      "pt": "Dashboard para acompanhar menções a marcas em respostas de IA, comparar concorrentes e reunir evidências para relatórios.",
+      "en": "A dashboard to track brand mentions in AI answers, compare competitors, and gather evidence for reports."
+    },
+    "role": {
+      "pt": "Projeto freelancer · engenharia de produto",
+      "en": "Freelance · product engineering"
+    },
+    "status": {
+      "pt": "Estudo de caso",
+      "en": "Case study"
+    },
+    "outcome": {
+      "pt": "Demonstração com dados de exemplo e reconstruções identificadas no vídeo.",
+      "en": "The walkthrough uses sample data and labeled reconstructions."
+    },
+    "stack": [
+      "React",
+      "Vite",
+      "TypeScript",
+      "TanStack Query",
+      "WebSockets"
+    ],
+    "image": "/media/cases/georank-capa.webp",
+    "challenge": {
+      "pt": "Deixar o resultado rastreável até a pergunta e a resposta que deram origem à menção.",
+      "en": "Make each result traceable to the question and response behind the mention."
+    },
+    "architecture": {
+      "pt": "O dashboard em React e Vite separa o acompanhamento de domínios, palavras-chave, menções e relatórios, com consultas organizadas por área.",
+      "en": "The React and Vite dashboard separates domains, keywords, mentions, and reporting, with queries organized by area."
+    },
+    "built": {
+      "pt": [
+        "Painel de visibilidade e fluxo de monitoramento.",
+        "Consultas, histórico de menções e relatórios."
+      ],
+      "en": [
+        "Visibility dashboard and monitoring workflow.",
+        "Queries, mention history, and reporting."
+      ]
+    },
+    "gallery": [],
+    "diagram": [
+      [
+        "React",
+        "Vite"
+      ],
+      [
+        "Domínios",
+        "Menções"
+      ],
+      [
+        "Relatórios"
+      ]
+    ],
+    "accent": "#b0c5ff"
+  },
+  {
+    "id": "agronexus",
+    "film": "/films/agronexus.mp4",
+    "duration": "01:37",
+    "name": "AgroNexus",
+    "logo": "/media/cases/agronexus-capa.webp",
+    "category": {
+      "pt": "Freelance · gestão agrícola",
+      "en": "Freelance · farm management"
+    },
+    "description": {
+      "pt": "Plataforma para reunir lavoura, agenda, estoque, clima e irrigação no acompanhamento de uma fazenda.",
+      "en": "A platform that brings together crops, scheduling, inventory, weather, and irrigation for farm operations."
+    },
+    "role": {
+      "pt": "Projeto freelancer · engenharia de produto",
+      "en": "Freelance · product engineering"
+    },
+    "status": {
+      "pt": "Estudo de caso",
+      "en": "Case study"
+    },
+    "outcome": {
+      "pt": "Demonstração com dados de exemplo e reconstruções identificadas no vídeo.",
+      "en": "The walkthrough uses sample data and labeled reconstructions."
+    },
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "React Query",
+      "Go"
+    ],
+    "image": "/media/cases/agronexus-capa.webp",
+    "challenge": {
+      "pt": "Manter cada tarefa ligada ao talhão e aos insumos que a equipe precisa acompanhar.",
+      "en": "Keep tasks connected to the field and supplies the team needs to track."
+    },
+    "architecture": {
+      "pt": "O cliente Next.js organiza a operação por áreas, com uma API em Go que separa lavoura, tarefas, estoque e relatórios.",
+      "en": "The Next.js client organizes operations by area, with a Go API separating crops, tasks, inventory, and reporting."
+    },
+    "built": {
+      "pt": [
+        "Página pública e painel agrícola.",
+        "Áreas de lavoura, agenda, estoque, clima e relatórios."
+      ],
+      "en": [
+        "Public website and farm dashboard.",
+        "Crop, schedule, stock, weather, and reporting areas."
+      ]
+    },
+    "gallery": [],
+    "diagram": [
+      [
+        "Next.js",
+        "React Query"
+      ],
+      [
+        "Lavoura",
+        "Agenda",
+        "Estoque"
+      ],
+      [
+        "API Go"
+      ]
+    ],
+    "accent": "#b6dd91",
+    "source": "https://github.com/c7bc/agronexus"
+  },
+  {
+    "id": "arixa",
+    "film": "/films/arixa.mp4",
+    "duration": "01:31",
+    "name": "Arixá",
+    "logo": "/media/cases/arixa-capa.webp",
+    "category": {
+      "pt": "Freelance · interface de IA",
+      "en": "Freelance · AI interface"
+    },
+    "description": {
+      "pt": "Interface de conversa e descoberta de assistentes, com entrada, área de chat e histórico.",
+      "en": "A conversational interface with assistant discovery, sign-in, chat, and history."
+    },
+    "role": {
+      "pt": "Projeto freelancer · engenharia de produto",
+      "en": "Freelance · product engineering"
+    },
+    "status": {
+      "pt": "Estudo de caso",
+      "en": "Case study"
+    },
+    "outcome": {
+      "pt": "Demonstração com dados de exemplo e reconstruções identificadas no vídeo.",
+      "en": "The walkthrough uses sample data and labeled reconstructions."
+    },
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "NextAuth"
+    ],
+    "image": "/media/cases/arixa-capa.webp",
+    "challenge": {
+      "pt": "Deixar o andamento da conversa legível da primeira pergunta aos próximos turnos.",
+      "en": "Make conversations legible from the first question through follow-up turns."
+    },
+    "architecture": {
+      "pt": "O cliente usa Next.js e TypeScript. A área de chat, a descoberta de assistentes e as rotas de autenticação ficam em fluxos separados.",
+      "en": "The client uses Next.js and TypeScript. Chat, assistant discovery, and authentication routes live in separate workflows."
+    },
+    "built": {
+      "pt": [
+        "Entrada responsiva, área de conversa e interface de assistentes.",
+        "Estados de leitura, composição e navegação."
+      ],
+      "en": [
+        "Responsive entry, conversation, and assistant interface.",
+        "Reading, composing, and navigation states."
+      ]
+    },
+    "gallery": [],
+    "diagram": [
+      [
+        "Next.js",
+        "TypeScript"
+      ],
+      [
+        "Rotas de acesso",
+        "Chat"
+      ],
+      [
+        "Conversas",
+        "Assistentes"
+      ]
+    ],
+    "accent": "#c8baff"
+  },
 ];
 
-// Temporarily omit this case from the public portfolio.
-export const projects = allProjects.filter(project => project.id !== 'orvunia');
+// The Orvunia record is commented out until Daniel authorizes publication.
+export const projects = allProjects;
+
+const featuredProjectIds = new Set(['zapyflow', 'vettano', 'kalevo', 'infinity']);
+export const featuredProjects = projects.filter(project => featuredProjectIds.has(project.id));
+export const freelanceProjects = projects.filter(project => !featuredProjectIds.has(project.id));

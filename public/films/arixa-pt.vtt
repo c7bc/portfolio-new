@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:01.480 --> 00:00:04.122
+O Arixá explora como oferecer um chat de
+IA
+
+00:00:04.197 --> 00:00:07.471
+com uma interface simples. A pessoa
+chega, começa uma
+
+00:00:07.546 --> 00:00:11.200
+conversa e precisa entender o que
+aconteceu enquanto espera
+
+00:00:11.275 --> 00:00:14.296
+a resposta. Neste exemplo, vou pedir um
+resumo de
+
+00:00:14.371 --> 00:00:17.266
+uma pauta fictícia, só pra mostrar o
+caminho da
+
+00:00:17.341 --> 00:00:18.656
+pergunta ao resultado.
+
+00:00:18.731 --> 00:00:21.001
+O ponto de partida é o campo de mensagem.
+
+00:00:21.076 --> 00:00:23.574
+Eu escrevo o que quero, dou contexto e
+envio.
+
+00:00:23.649 --> 00:00:26.834
+A interface tem que preservar a pergunta
+naquele momento,
+
+00:00:26.909 --> 00:00:29.980
+mesmo enquanto o serviço ainda responde.
+Aqui o exemplo
+
+00:00:30.055 --> 00:00:33.011
+tem uma pauta curta com três informações
+que precisam
+
+00:00:33.086 --> 00:00:34.097
+voltar organizadas.
+
+00:00:34.172 --> 00:00:37.796
+Numa conversa, a primeira resposta quase
+nunca encerra o
+
+00:00:37.871 --> 00:00:41.230
+assunto. Então eu acrescento um pedido
+sobre o prazo
+
+00:00:41.305 --> 00:00:44.731
+e mantenho os dois turnos visíveis. O
+importante aqui
+
+00:00:44.806 --> 00:00:47.835
+é ficar claro que a segunda pergunta
+pertence à
+
+00:00:47.910 --> 00:00:51.666
+conversa em andamento. A resposta deste
+trecho foi montada
+
+00:00:51.741 --> 00:00:52.986
+para a demonstração.
+
+00:00:53.061 --> 00:00:55.657
+Tem também o que acontece se o serviço
+demora
+
+00:00:55.732 --> 00:00:58.565
+ou falha. Um estado de espera serve pra
+orientar,
+
+00:00:58.640 --> 00:01:00.821
+e o campo de mensagem tem que voltar a
+
+00:01:00.896 --> 00:01:04.322
+ficar disponível quando a tentativa
+termina. Eu dou atenção
+
+00:01:04.397 --> 00:01:06.934
+a esse trecho porque é onde o usuário
+decide
+
+00:01:07.009 --> 00:01:09.664
+se espera, ajusta a pergunta ou tenta de
+novo.
+
+00:01:09.739 --> 00:01:12.906
+O projeto foi feito com Next.js e
+TypeScript, com
+
+00:01:12.981 --> 00:01:15.818
+rotas de entrada e uma área própria de
+chat.
+
+00:01:15.893 --> 00:01:18.861
+Pra mim, o trabalho de interface é deixar
+cada
+
+00:01:18.936 --> 00:01:22.038
+etapa legível. A pessoa vê a pergunta que
+acabou
+
+00:01:22.113 --> 00:01:24.883
+de enviar, o estado da conversa e o
+próximo
+
+00:01:24.958 --> 00:01:26.405
+lugar em que pode agir.

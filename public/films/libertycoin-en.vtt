@@ -1,0 +1,86 @@
+WEBVTT
+
+00:00:01.480 --> 00:00:05.543
+LibertyCoin was a Web3 project with a
+presale interface.
+
+00:00:05.618 --> 00:00:10.272
+This visual reconstruction shows how the
+screen presents phases,
+
+00:00:10.347 --> 00:00:13.819
+wallet status, and an action review. The
+data is
+
+00:00:13.894 --> 00:00:17.809
+fictional and the sequence demonstrates
+the interface.
+
+00:00:17.884 --> 00:00:21.420
+The opening shows the current phase and
+the other
+
+00:00:21.495 --> 00:00:25.548
+phases in sequence. That small detail
+helps people avoid
+
+00:00:25.623 --> 00:00:30.044
+confusing past information with what the
+interface is showing
+
+00:00:30.119 --> 00:00:34.024
+now. The progress here only illustrates
+the component.
+
+00:00:34.099 --> 00:00:37.498
+Next I open a simulated wallet state. The
+main
+
+00:00:37.573 --> 00:00:41.652
+concern is making the status visible
+before any action.
+
+00:00:41.727 --> 00:00:45.806
+You can identify the sample wallet,
+review the summary,
+
+00:00:45.881 --> 00:00:48.902
+and see which step is open. None of these
+
+00:00:48.977 --> 00:00:50.941
+screens uses a real wallet.
+
+00:00:51.016 --> 00:00:56.728
+The review preserves the phase details
+and shows which
+
+00:00:56.803 --> 00:01:02.193
+step would come next. An incomplete state
+should be
+
+00:01:02.268 --> 00:01:07.336
+as legible as a ready one. This
+walkthrough ends
+
+00:01:07.411 --> 00:01:13.766
+at preview, with no signature, purchase,
+or on-chain change.
+
+00:01:13.841 --> 00:01:16.226
+The repository uses a Next.js client and
+a separate
+
+00:01:16.301 --> 00:01:19.168
+backend with Express and Prisma. The
+reconstruction shows how
+
+00:01:19.243 --> 00:01:21.966
+to design an experience around an
+integration with several
+
+00:01:22.041 --> 00:01:24.378
+states. The phase, wallet, and review
+need to stay
+
+00:01:24.453 --> 00:01:25.969
+identifiable throughout the flow.

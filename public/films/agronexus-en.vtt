@@ -1,0 +1,98 @@
+WEBVTT
+
+00:00:01.480 --> 00:00:05.302
+AgroNexus brings together three things a
+farm needs: the
+
+00:00:05.377 --> 00:00:09.059
+field, the work planned there, and the
+material needed
+
+00:00:09.134 --> 00:00:12.678
+for the job. When those details live
+separately, the
+
+00:00:12.753 --> 00:00:16.226
+team has to piece them together before
+acting. I’ll
+
+00:00:16.301 --> 00:00:19.358
+walk through that flow with a fictional
+farm.
+
+00:00:19.433 --> 00:00:23.244
+I start in the crop management area. A
+field
+
+00:00:23.319 --> 00:00:27.749
+is the reference point for its crop and
+activities.
+
+00:00:27.824 --> 00:00:31.548
+In this example, I open the South Field
+and
+
+00:00:31.623 --> 00:00:36.141
+find a scheduled inspection. That makes
+it easier to
+
+00:00:36.216 --> 00:00:38.880
+see which area needs attention.
+
+00:00:38.955 --> 00:00:42.950
+I then look at scheduling and inventory.
+The calendar
+
+00:00:43.025 --> 00:00:46.944
+shows when the work is planned. Inventory
+shows what
+
+00:00:47.019 --> 00:00:50.554
+is available and what has already moved.
+In the
+
+00:00:50.629 --> 00:00:54.854
+example, I compare the planned supplies
+with the balance
+
+00:00:54.929 --> 00:00:58.694
+in the dashboard. The quantities are
+illustrative.
+
+00:00:58.769 --> 00:01:02.163
+The project also includes areas for
+weather, irrigation, and
+
+00:01:02.238 --> 00:01:05.516
+reporting. Those inputs change at
+different rates. A field
+
+00:01:05.591 --> 00:01:08.985
+inspection changes when the team adjusts
+the schedule, while
+
+00:01:09.060 --> 00:01:12.049
+a forecast changes with new data. The
+interface keeps
+
+00:01:12.124 --> 00:01:13.841
+the origin of each input clear.
+
+00:01:13.916 --> 00:01:18.158
+The frontend uses Next.js and TypeScript.
+The Go backend
+
+00:01:18.233 --> 00:01:22.862
+organizes operations by domain, such as
+inventory, crops, and
+
+00:01:22.937 --> 00:01:27.025
+tasks. That separation shows up in the
+product: people
+
+00:01:27.100 --> 00:01:31.188
+open the right area, understand the
+current state, and
+
+00:01:31.263 --> 00:01:32.807
+find the next action.

@@ -1,0 +1,102 @@
+WEBVTT
+
+00:00:01.480 --> 00:00:04.738
+O LibertyCoin foi um projeto Web3 com uma
+interface
+
+00:00:04.813 --> 00:00:08.659
+de pré-venda. Nesta reconstrução visual,
+eu vou mostrar como
+
+00:00:08.734 --> 00:00:11.731
+a tela apresenta as fases, o estado da
+carteira
+
+00:00:11.806 --> 00:00:14.149
+e a revisão de uma ação. Os dados são
+
+00:00:14.224 --> 00:00:17.809
+fictícios e a sequência é uma
+demonstração de interface.
+
+00:00:17.884 --> 00:00:20.350
+Na abertura eu mostro a fase em destaque
+e
+
+00:00:20.425 --> 00:00:23.194
+as outras fases em sequência. Esse é um
+detalhe
+
+00:00:23.269 --> 00:00:26.280
+que parece pequeno, mas evita que a
+pessoa confunda
+
+00:00:26.355 --> 00:00:29.184
+uma informação antiga com o que a
+interface está
+
+00:00:29.259 --> 00:00:32.451
+mostrando agora. O progresso que aparece
+aqui serve só
+
+00:00:32.526 --> 00:00:34.024
+pra ilustrar o componente.
+
+00:00:34.099 --> 00:00:37.221
+Depois eu abro um estado simulado de
+carteira. A
+
+00:00:37.296 --> 00:00:41.084
+principal preocupação aqui é tornar o
+estado visível antes
+
+00:00:41.159 --> 00:00:44.414
+de qualquer ação. Dá pra identificar a
+carteira de
+
+00:00:44.489 --> 00:00:47.544
+exemplo, rever o resumo e saber qual
+etapa está
+
+00:00:47.619 --> 00:00:50.941
+aberta. Nenhuma dessas telas usa uma
+carteira real.
+
+00:00:51.016 --> 00:00:55.449
+Na revisão, a interface mantém os dados
+da fase
+
+00:00:55.524 --> 00:00:59.476
+e destaca a etapa que viria em seguida.
+Um
+
+00:00:59.551 --> 00:01:05.231
+estado incompleto precisa ficar tão
+legível quanto um estado
+
+00:01:05.306 --> 00:01:10.409
+pronto. Aqui eu encerro na prévia, sem
+assinatura, sem
+
+00:01:10.484 --> 00:01:13.766
+compra e sem mudança em blockchain.
+
+00:01:13.841 --> 00:01:15.964
+O repositório usa Next.js no cliente e um
+backend
+
+00:01:16.039 --> 00:01:18.432
+separado com Express e Prisma. A
+reconstrução serve pra
+
+00:01:18.507 --> 00:01:21.079
+explicar o desenho da experiência quando
+uma integração tem
+
+00:01:21.154 --> 00:01:23.726
+vários estados. Fase, carteira e revisão
+precisam continuar
+
+00:01:23.801 --> 00:01:25.969
+identificáveis enquanto a pessoa passa
+pelo fluxo.

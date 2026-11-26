@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:01.480 --> 00:00:04.012
+O GeoRank parte de uma pergunta que eu
+acho
+
+00:00:04.087 --> 00:00:06.801
+bem prática. Se alguém pede à IA uma
+indicação
+
+00:00:06.876 --> 00:00:10.014
+de ferramentas numa categoria, a sua
+marca aparece? O
+
+00:00:10.089 --> 00:00:13.288
+projeto organiza essa pesquisa no tempo.
+Vou mostrar o
+
+00:00:13.363 --> 00:00:16.198
+painel e usar a marca fictícia Estúdio
+Norte pra
+
+00:00:16.273 --> 00:00:18.320
+explicar como eu leria o resultado.
+
+00:00:18.395 --> 00:00:21.708
+Eu começo delimitando o que quero
+acompanhar. Um domínio
+
+00:00:21.783 --> 00:00:24.915
+identifica a marca e as palavras ou
+perguntas definem
+
+00:00:24.990 --> 00:00:28.182
+a pesquisa. Quanto mais aberto o recorte,
+mais difícil
+
+00:00:28.257 --> 00:00:32.296
+sobre software de gestão, mantendo o
+mesmo recorte entre as rodadas.
+
+00:00:32.371 --> 00:00:35.685
+sobre software de gestão, mantendo o
+mesmo recorte entre
+
+00:00:35.760 --> 00:00:38.645
+O indicador dá uma noção geral, mas eu
+quero
+
+00:00:38.720 --> 00:00:41.335
+poder abrir o que está por trás dele. Na
+
+00:00:41.410 --> 00:00:44.968
+área de menções, faz diferença saber qual
+pergunta foi
+
+00:00:45.043 --> 00:00:47.928
+feita, em que rodada apareceu a marca e
+qual
+
+00:00:48.003 --> 00:00:51.157
+foi o trecho. Assim dá pra discutir a
+observação
+
+00:00:51.232 --> 00:00:53.175
+usando o registro da resposta.
+
+00:00:53.250 --> 00:00:56.813
+Daí entram concorrentes e relatórios. Eu
+comparo marcas dentro
+
+00:00:56.888 --> 00:00:59.572
+do mesmo recorte e organizo o que
+encontrei pra
+
+00:00:59.647 --> 00:01:02.976
+compartilhar com a equipe. As contagens
+que aparecem neste
+
+00:01:03.051 --> 00:01:06.204
+exemplo são de demonstração. Na
+interface, eu quero que
+
+00:01:06.279 --> 00:01:08.669
+a origem de uma mudança fique tão fácil
+de
+
+00:01:08.744 --> 00:01:10.664
+encontrar quanto o próprio número.
+
+00:01:10.739 --> 00:01:13.801
+O dashboard em React reúne domínios,
+palavras, menções e
+
+00:01:13.876 --> 00:01:17.442
+relatórios. O valor dessa organização
+aparece quando alguém volta
+
+00:01:17.517 --> 00:01:20.691
+ao painel dias depois e consegue
+reconstruir o raciocínio.
+
+00:01:20.766 --> 00:01:23.268
+Ela vê o que foi acompanhado, abre a
+evidência
+
+00:01:23.343 --> 00:01:26.405
+e entende por que aquela observação
+entrou no relatório.

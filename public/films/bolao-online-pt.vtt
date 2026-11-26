@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:01.480 --> 00:00:04.155
+O Bolão Online é um frontend que organiza
+a
+
+00:00:04.230 --> 00:00:07.353
+consulta de concursos e a navegação até
+os bolões.
+
+00:00:07.428 --> 00:00:11.190
+Eu começo pelo que qualquer visitante
+consegue entender, sem
+
+00:00:11.265 --> 00:00:14.259
+depender de uma conta. O exemplo deste
+vídeo usa
+
+00:00:14.334 --> 00:00:17.905
+um concurso fictício pra explicar onde
+entram o catálogo,
+
+00:00:17.980 --> 00:00:19.695
+as regras e a identificação.
+
+00:00:19.770 --> 00:00:22.796
+Na tela de concursos, a interface reúne
+os tipos
+
+00:00:22.871 --> 00:00:25.509
+de jogo e oferece um lugar pra comparar
+as
+
+00:00:25.584 --> 00:00:28.675
+opções disponíveis. A lista é o ponto de
+partida.
+
+00:00:28.750 --> 00:00:31.646
+Eu abro um item para ver os detalhes,
+mantenho
+
+00:00:31.721 --> 00:00:34.941
+a referência do concurso e chego às
+informações que
+
+00:00:35.016 --> 00:00:36.685
+ajudam a entender a oferta.
+
+00:00:36.760 --> 00:00:40.246
+Uma parte importante é a área de
+perguntas frequentes.
+
+00:00:40.321 --> 00:00:43.610
+Tem gente que chega querendo entender um
+termo, uma
+
+00:00:43.685 --> 00:00:47.303
+condição ou o funcionamento de uma etapa.
+Minha intenção
+
+00:00:47.378 --> 00:00:50.337
+com esse caminho era dar uma resposta
+antes de
+
+00:00:50.412 --> 00:00:52.909
+pedir que a pessoa avance pro cadastro.
+
+00:00:52.984 --> 00:00:56.472
+Quando a pessoa decide entrar, o cadastro
+vira um
+
+00:00:56.547 --> 00:00:59.962
+fluxo separado. Aqui eu só mostro a
+passagem pra
+
+00:01:00.037 --> 00:01:03.452
+essa área com dados de exemplo. A
+dificuldade do
+
+00:01:03.527 --> 00:01:07.960
+pode ser consultado publicamente e o que
+precisa de uma conta.
+
+00:01:08.035 --> 00:01:11.668
+pode ser consultado publicamente e o que
+precisa de
+
+00:01:11.743 --> 00:01:14.739
+O cliente usa Next.js, React e Chakra. Na
+reconstrução,
+
+00:01:14.814 --> 00:01:17.362
+eu mantive o foco nas decisões que dão
+contexto
+
+00:01:17.437 --> 00:01:19.930
+à tela. Encontrar um concurso, ler as
+regras e
+
+00:01:20.005 --> 00:01:23.335
+Toda a sequência é ilustrativa, sem
+aposta ou pagamento real.
+
+00:01:23.410 --> 00:01:26.405
+Toda a sequência é ilustrativa, sem
+aposta ou pagamento

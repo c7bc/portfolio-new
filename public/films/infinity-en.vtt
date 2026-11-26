@@ -1,0 +1,95 @@
+WEBVTT
+
+00:00:01.480 --> 00:00:04.941
+Infinity Boost was built to organize a
+kind of
+
+00:00:05.016 --> 00:00:09.860
+purchase that often happened across
+scattered messages. You look
+
+00:00:09.935 --> 00:00:13.703
+for a gaming service, compare options,
+and want to
+
+00:00:13.778 --> 00:00:17.469
+know where the order stands. Here is that
+journey
+
+00:00:17.544 --> 00:00:20.620
+using project screens and a sample order.
+
+00:00:20.695 --> 00:00:24.817
+First, I separate what people are looking
+for. Ranking
+
+00:00:24.892 --> 00:00:28.314
+up is a service. Buying an account or in-
+game
+
+00:00:28.389 --> 00:00:32.512
+currency is a different task. The
+catalogue makes that
+
+00:00:32.587 --> 00:00:36.631
+distinction early. An offer should show
+the game, its
+
+00:00:36.706 --> 00:00:40.673
+description, and the terms before someone
+continues.
+
+00:00:40.748 --> 00:00:44.478
+After a purchase, the interface has a
+different job.
+
+00:00:44.553 --> 00:00:47.626
+It needs to show what has happened and
+what
+
+00:00:47.701 --> 00:00:51.212
+comes next. In this example, the order
+moves from
+
+00:00:51.287 --> 00:00:55.603
+confirmed to in progress. The
+conversation stays attached to
+
+00:00:55.678 --> 00:00:58.970
+the order so both sides keep the same
+context.
+
+00:00:59.045 --> 00:01:02.650
+The client uses Next.js. Orders and
+catalogue data go
+
+00:01:02.725 --> 00:01:06.329
+through a Go API backed by PostgreSQL.
+Messaging uses
+
+00:01:06.404 --> 00:01:11.049
+real-time communication, while payments
+have a separate integration.
+
+00:01:11.124 --> 00:01:15.284
+That keeps business state and
+conversation related, with each
+
+00:01:15.359 --> 00:01:16.950
+following its own rules.
+
+00:01:17.025 --> 00:01:21.793
+The commercial project was discontinued.
+This walkthrough records the
+
+00:01:21.868 --> 00:01:26.004
+interface and illustrates the steps with
+fictional data. The
+
+00:01:26.079 --> 00:01:30.846
+and conversation connected so people can
+pick up where they left off.
+
+00:01:30.921 --> 00:01:34.636
+and conversation connected so people can
+pick up where

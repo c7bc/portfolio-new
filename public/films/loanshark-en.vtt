@@ -1,0 +1,93 @@
+WEBVTT
+
+00:00:01.480 --> 00:00:04.849
+LoanShark was a Web3 project with an
+interface for
+
+00:00:04.924 --> 00:00:08.500
+assets and loans. I’ll show the original
+homepage and
+
+00:00:08.575 --> 00:00:13.115
+reconstruct the navigation with fictional
+data. The technical focus
+
+00:00:13.190 --> 00:00:16.077
+is how the screen changes as a wallet
+moves
+
+00:00:16.152 --> 00:00:18.213
+from disconnected to connected.
+
+00:00:18.288 --> 00:00:22.210
+Wallet connection is a state that affects
+several areas.
+
+00:00:22.285 --> 00:00:25.922
+On the homepage, I can recognize the
+marketplace and
+
+00:00:25.997 --> 00:00:29.562
+assets sections. When I open the sample
+wallet, the
+
+00:00:29.637 --> 00:00:33.560
+interface shows which context it is
+using. The addresses
+
+00:00:33.635 --> 00:00:35.416
+here are demo identifiers.
+
+00:00:35.491 --> 00:00:38.063
+In the asset list, I look at the item
+
+00:00:38.138 --> 00:00:41.784
+before opening its details. What appears
+on the card
+
+00:00:41.859 --> 00:00:45.362
+should correspond to what appears in the
+panel. In
+
+00:00:45.437 --> 00:00:49.799
+this walkthrough, the asset details
+remain visible long enough
+
+00:00:49.874 --> 00:00:51.445
+to see that transition.
+
+00:00:51.520 --> 00:00:55.627
+The next screen simulates the details
+someone would review
+
+00:00:55.702 --> 00:00:59.448
+before starting an action. The selected
+asset and the
+
+00:00:59.523 --> 00:01:03.774
+review step with a fictional wallet and
+send no transaction.
+
+00:01:03.849 --> 00:01:07.163
+review step with a fictional wallet and
+send no
+
+00:01:07.238 --> 00:01:11.040
+The client uses Next.js and React. The
+backend includes
+
+00:01:11.115 --> 00:01:15.269
+Express and integrations with Supabase
+and Solana. I present
+
+00:01:15.344 --> 00:01:19.216
+this case as an interface challenge: when
+several states
+
+00:01:19.291 --> 00:01:23.163
+change together, users still need to
+understand what the
+
+00:01:23.238 --> 00:01:26.405
+screen received and which action is
+available.

@@ -1,0 +1,102 @@
+WEBVTT
+
+00:00:01.480 --> 00:00:05.639
+O TradePing, que também aparece como
+TradingAlive no código,
+
+00:00:05.714 --> 00:00:09.873
+junta observação de mercado e alertas
+numa interface mobile.
+
+00:00:09.948 --> 00:00:13.471
+Eu começo pelo modo convidado que
+consegui abrir no
+
+00:00:13.546 --> 00:00:17.423
+a lista de ativos, a regra de alerta e o
+retorno do app.
+
+00:00:17.498 --> 00:00:20.104
+a lista de ativos, a regra de alerta e
+
+00:00:20.179 --> 00:00:22.906
+O primeiro caminho é sair da lista e
+abrir
+
+00:00:22.981 --> 00:00:25.373
+um ativo. A tela muda de uma visão de
+
+00:00:25.448 --> 00:00:29.242
+conjunto pra detalhes daquele item. Aqui
+o identificador e
+
+00:00:29.317 --> 00:00:32.377
+a série do gráfico são fictícios. O que
+importa
+
+00:00:32.452 --> 00:00:35.311
+é o contexto: eu posso saber qual item
+estou
+
+00:00:35.386 --> 00:00:38.379
+observando antes de configurar qualquer
+regra.
+
+00:00:38.454 --> 00:00:41.134
+Eu simulo agora um alerta de preço acima
+de
+
+00:00:41.209 --> 00:00:43.761
+um valor. Quero ver o ativo, a direção da
+
+00:00:43.836 --> 00:00:46.836
+comparação e o limite no mesmo momento.
+Quando a
+
+00:00:46.911 --> 00:00:49.911
+interface resume a regra em uma frase,
+fica mais
+
+00:00:49.986 --> 00:00:53.626
+fácil perceber um número errado ou uma
+condição invertida.
+
+00:00:53.701 --> 00:00:57.102
+Depois de confirmar a regra no ambiente
+de demonstração,
+
+00:00:57.177 --> 00:01:00.080
+o alerta aparece na lista. Esse retorno
+visual é
+
+00:01:00.155 --> 00:01:03.245
+tão importante quanto o formulário. A
+pessoa vê que
+
+00:01:03.320 --> 00:01:07.092
+contexto do ativo. A notificação do
+exemplo também é simulada.
+
+00:01:07.167 --> 00:01:10.319
+contexto do ativo. A notificação do
+exemplo também é
+
+00:01:10.394 --> 00:01:13.498
+O cliente usa Flutter e Dart. O
+repositório também
+
+00:01:13.573 --> 00:01:16.932
+tem um serviço de alertas, comunicação
+por WebSocket e
+
+00:01:17.007 --> 00:01:20.492
+integração com notificações. A ideia por
+trás do projeto
+
+00:01:20.567 --> 00:01:23.162
+é que a informação do evento volte pra
+uma
+
+00:01:23.237 --> 00:01:26.405
+tela que faça sentido para quem
+configurou a regra.

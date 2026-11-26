@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import {useRef,useState} from 'react';
 import {SiReact,SiNextdotjs,SiTypescript,SiGo,SiGodotengine,SiPostgresql,SiRedis,SiNatsdotio,SiDocker,SiKubernetes,SiCloudflare,SiBun,SiPython,SiGit} from 'react-icons/si';
-import {projects,type Locale,type Project} from './project-data';
+import { featuredProjects, freelanceProjects, type Locale, type Project } from './project-data';
 
 export function Contours(){return <svg className="contour-art" viewBox="0 0 1400 800" fill="none" aria-hidden="true"><g className="contour-rotation"><path d="M-180-120C-20 800 850 770 1000 80S1480-320 1600 300M-280-120C-120 900 950 870 1100 80S1580-320 1700 300M-380-120C-220 1000 1050 970 1200 80S1680-320 1800 300"/><ellipse cx="300" cy="-200" rx="450" ry="410"/><ellipse cx="1150" cy="80" rx="450" ry="610" transform="rotate(-28 1150 80)"/></g></svg>;}
 export function ShapeGarden(){return <div className="geometry-cluster" aria-hidden="true"><svg viewBox="0 0 560 330" fill="none">
@@ -27,10 +27,44 @@ export function StackCloud({locale}:{locale:Locale}){
  return <section className="stack-section content-width"><div className="split-heading"><h2>{locale==='pt'?'Tecnologia a serviço':'Tools and technology'}<br/><em>{locale==='pt'?'do produto.':'behind the work.'}</em></h2><p>{locale==='pt'?'Uma stack que acompanha o problema. Uso interfaces web e clientes nativos, serviços em Go e TypeScript, bancos, filas e infraestrutura — com IA como ferramenta de desenvolvimento e como parte de produtos.':'A stack shaped by the problem. Web interfaces and native clients, Go and TypeScript services, databases, queues and infrastructure — with AI as a development tool and part of products.'}</p></div><div className="stack-filters">{categories.map(([id,label])=><button key={id} aria-pressed={filter===id} onClick={()=>setFilter(id)}>{label}</button>)}</div><div className="stack-cloud">{tools.map(tool=>{const Icon=tool.icon;return <div className={`stack-tool ${filter!=='all'&&filter!==tool.group?'is-dimmed':''}`} key={tool.name}><div style={{'--tool-color':tool.color} as React.CSSProperties}>{Icon?<Icon aria-hidden="true"/>:<span>{tool.name==='AWS'?'aws':'✳'}</span>}</div><span>{tool.name}</span></div>;})}</div></section>;
 }
 
-export function WorkIndex({locale,compact=false}:{locale:Locale;compact?:boolean}){
- const [view,setView]=useState<'list'|'grid'>(compact?'grid':'list');
- const count=String(projects.length).padStart(2,'0');
- return <div className={`work-index index-${view} ${compact?'compact-index':''}`}><div className="index-toolbar"><span>{locale==='pt'?`${count} projetos selecionados`:`${count} selected projects`}</span><div><button aria-pressed={view==='list'} onClick={()=>setView('list')}>{locale==='pt'?'Lista':'List'} ☰</button><button aria-pressed={view==='grid'} onClick={()=>setView('grid')}>{locale==='pt'?'Grade':'Grid'} ⊞</button></div></div><div className="index-entries">{projects.map((p,i)=><Link className={`index-entry entry-${p.id}`} key={p.id} href={`/${locale}/work/${p.id}`} style={{'--project-accent':p.accent} as React.CSSProperties}><figure className="index-preview"><Image src={p.gallery[0]||p.image} alt={p.name} width={1600} height={900} sizes="(max-width:700px) 88vw, 50vw"/><span>↗</span></figure><div className="index-entry-name"><h2>{p.name}</h2><span>{p.category[locale]}</span></div><span className="index-number">{String(i+1).padStart(2,'0')}</span></Link>)}</div></div>;
+function WorkGroup({ id, title, entries, locale }: { id: string; title: string; entries: Project[]; locale: Locale }) {
+  return (
+    <section className="work-project-group" aria-labelledby={id}>
+      <h2 className="work-group-title" id={id}>{title}</h2>
+      <div className="index-entries">
+        {entries.map((project, index) => (
+          <Link className={`index-entry entry-${project.id}`} key={project.id} href={`/${locale}/work/${project.id}`} style={{ '--project-accent': project.accent } as React.CSSProperties}>
+            <figure className="index-preview">
+              <Image src={project.gallery[0] || project.image} alt={project.name} width={1600} height={900} sizes="(max-width:700px) 88vw, 50vw" />
+              <span>↗</span>
+            </figure>
+            <div className="index-entry-name"><h3>{project.name}</h3><span>{project.category[locale]}</span></div>
+            <span className="index-number">{String(index + 1).padStart(2, '0')}</span>
+          </Link>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export function WorkIndex({ locale, compact = false }: { locale: Locale; compact?: boolean }) {
+  const [view, setView] = useState<'list' | 'grid'>(compact ? 'grid' : 'list');
+  const count = featuredProjects.length + freelanceProjects.length;
+  const portuguese = locale === 'pt';
+  const scope = compact ? 'home-projects' : 'work-projects';
+  return (
+    <div className={`work-index index-${view} ${compact ? 'compact-index' : ''}`}>
+      <div className="index-toolbar">
+        <span>{count} {portuguese ? 'projetos' : 'projects'}</span>
+        <div>
+          <button aria-pressed={view === 'list'} onClick={() => setView('list')}>{portuguese ? 'Lista' : 'List'} ☰</button>
+          <button aria-pressed={view === 'grid'} onClick={() => setView('grid')}>{portuguese ? 'Grade' : 'Grid'} ⊞</button>
+        </div>
+      </div>
+      <WorkGroup id={`${scope}-featured`} title={portuguese ? 'Produtos em destaque' : 'Featured products'} entries={featuredProjects} locale={locale} />
+      <WorkGroup id={`${scope}-freelance`} title={portuguese ? 'Projetos freelancer' : 'Freelance projects'} entries={freelanceProjects} locale={locale} />
+    </div>
+  );
 }
 
 export function ProjectGallery({project,locale}:{project:Project;locale:Locale}){

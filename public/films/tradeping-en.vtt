@@ -1,0 +1,92 @@
+WEBVTT
+
+00:00:01.480 --> 00:00:06.442
+TradePing, also called TradingAlive in
+the codebase, brings market
+
+00:00:06.517 --> 00:00:10.564
+monitoring and alerts into a mobile
+interface. I start
+
+00:00:10.639 --> 00:00:14.075
+with the guest view that runs in Flutter.
+Then
+
+00:00:14.150 --> 00:00:17.433
+I use simulated data to show a watchlist,
+an
+
+00:00:17.508 --> 00:00:20.104
+alert rule, and the app’s response.
+
+00:00:20.179 --> 00:00:23.083
+The first path is from the list to an
+
+00:00:23.158 --> 00:00:27.189
+asset. The screen moves from an overview
+to details
+
+00:00:27.264 --> 00:00:31.134
+for one item. The identifier and chart
+series are
+
+00:00:31.209 --> 00:00:35.562
+fictional. The important part is knowing
+which item you
+
+00:00:35.637 --> 00:00:38.379
+are viewing before creating a rule.
+
+00:00:38.454 --> 00:00:41.468
+I now simulate a price alert above a
+threshold.
+
+00:00:41.543 --> 00:00:44.754
+I want to see the asset, comparison
+direction, and
+
+00:00:44.829 --> 00:00:48.763
+threshold together. When the interface
+summarizes the rule in
+
+00:00:48.838 --> 00:00:51.523
+one sentence, it is easier to spot a
+wrong
+
+00:00:51.598 --> 00:00:53.626
+number or an inverted condition.
+
+00:00:53.701 --> 00:00:57.188
+After confirming the rule in the demo,
+the alert
+
+00:00:57.263 --> 00:01:00.897
+appears in the list. That feedback
+matters as much
+
+00:01:00.972 --> 00:01:04.236
+as the form. People see their settings in
+the
+
+00:01:04.311 --> 00:01:07.574
+list and can return to the asset context.
+The
+
+00:01:07.649 --> 00:01:10.319
+sample notification is simulated too.
+
+00:01:10.394 --> 00:01:14.092
+The client uses Flutter and Dart. The
+repository also
+
+00:01:14.167 --> 00:01:19.145
+includes an alert service, WebSocket
+communication, and a notifications
+
+00:01:19.220 --> 00:01:23.416
+to a screen that makes sense to the
+person who set the rule.
+
+00:01:23.491 --> 00:01:26.405
+to a screen that makes sense to the
+person
