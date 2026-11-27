@@ -56,7 +56,7 @@ const allProjects: Project[] = [
     status:{pt:'Projeto comercial encerrado',en:'Commercial project discontinued'},role:{pt:'Sócio · toda a parte técnica',en:'Partner · full technical responsibility'},stack:['Next.js','Go / Gin','PostgreSQL','WebSocket','Stripe'],image:'/media/cases/infinity-capa.webp',film:'/films/infinity.mp4',duration:'01:39',accent:'#b7c7ec',
     challenge:{pt:'Conectar compradores e prestadores ao longo da negociação e da entrega de um serviço.',en:'Connect buyers and providers throughout the negotiation and delivery of a service.'},
     architecture:{pt:'Frontend Next.js e API Go/Gin. PostgreSQL para persistência, WebSocket para comunicação e Stripe para pagamentos. As capturas registram o produto construído, sem representar operação atual.',en:'Next.js frontend and Go/Gin API. PostgreSQL persistence, WebSocket communication and Stripe payments. The captures document the built product, without implying current operations.'},
-    built:{pt:['Frontend, backend e ferramentas administrativas.','Fluxos de ofertas, pedidos e comunicação.','Pagamentos e operação técnica.'],en:['Frontend, backend and administrative tools.','Offers, orders and communication flows.','Payments and technical operations.']},gallery:['/media/infinity-order.jpg','/media/infinity-offer.jpg'],
+    built:{pt:['Frontend, backend e ferramentas administrativas.','Fluxos de ofertas, pedidos e comunicação.','Pagamentos e operação técnica.'],en:['Frontend, backend and administrative tools.','Offers, orders and communication flows.','Payments and technical operations.']},gallery:['/media/cases/infinity-ofertas.webp','/media/cases/infinity-produto.webp','/media/cases/infinity-pedido.webp'],
   },
   {
     "id": "radialistas",
@@ -527,7 +527,7 @@ const allProjects: Project[] = [
         "Notification and market event integrations."
       ]
     },
-    "gallery": [],
+    "gallery": ["/media/cases/tradeping-mercado.webp", "/media/cases/tradeping-alertas.webp"],
     "accent": "#a6b5f5",
     "diagram": [
       [
@@ -705,8 +705,8 @@ const allProjects: Project[] = [
       "en": "Case study"
     },
     "outcome": {
-      "pt": "Demonstração com dados de exemplo e reconstruções identificadas no vídeo.",
-      "en": "The walkthrough uses sample data and labeled reconstructions."
+      "pt": "Demonstração da interface original com respostas de exemplo.",
+      "en": "The walkthrough shows the original interface with sample responses."
     },
     "stack": [
       "Next.js",
@@ -734,7 +734,7 @@ const allProjects: Project[] = [
         "Reading, composing, and navigation states."
       ]
     },
-    "gallery": [],
+    "gallery": ["/media/cases/arixa-inicio.webp", "/media/cases/arixa-conversa.webp"],
     "diagram": [
       [
         "Next.js",
