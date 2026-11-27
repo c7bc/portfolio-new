@@ -48,7 +48,7 @@ const allProjects: Project[] = [
     status:{pt:'Projeto comercial encerrado',en:'Commercial project discontinued'},role:{pt:'Sócio · toda a parte técnica',en:'Partner · full technical responsibility'},stack:['Next.js','TypeScript','Supabase','PostgreSQL','Mux'],image:'/media/cases/kalevo-capa.webp',film:'/films/kalevo.mp4',duration:'01:44',url:'https://kalevo.com.br',accent:'#a7a4e0',
     challenge:{pt:'Conectar publicação de eventos, venda de ingressos e operação de acesso em uma experiência consistente.',en:'Connect event publication, ticket sales and entry operations in a consistent experience.'},
     architecture:{pt:'Next.js/TypeScript no frontend, Supabase/PostgreSQL para os dados, Mux para streaming e QR code para validação de acesso. O domínio preserva uma versão do produto; não representa continuidade comercial.',en:'Next.js/TypeScript frontend, Supabase/PostgreSQL data, Mux streaming and QR-code entry validation. The domain preserves a version of the product, without implying ongoing commercial operations.'},
-    built:{pt:['Frontend público e painel de gestão.','Fluxos de ingressos e validação por QR code.','Integrações de dados e streaming.'],en:['Public frontend and management dashboard.','Ticketing and QR-code validation flows.','Data and streaming integrations.']},gallery:['/media/kalevo.jpg'],
+    built:{pt:['Frontend público e painel de gestão.','Fluxos de ingressos e validação por QR code.','Integrações de dados e streaming.'],en:['Public frontend and management dashboard.','Ticketing and QR-code validation flows.','Data and streaming integrations.']},gallery:['/media/cases/kalevo-capa.webp','/media/cases/kalevo-programacao.webp'],
   },
   {
     id:'infinity',name:'Infinity Boost', logo:'/media/brands/infinity.svg',category:{pt:'Marketplace · jogos',en:'Marketplace · games'},
@@ -315,7 +315,8 @@ const allProjects: Project[] = [
       ]
     },
     "gallery": [
-      "/media/cases/bolao-online-capa.webp"
+      "/media/cases/bolao-online-capa.webp",
+      "/media/cases/bolao-online-detalhe.webp"
     ],
     "accent": "#a9d784",
     "diagram": [
