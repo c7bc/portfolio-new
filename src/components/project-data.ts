@@ -546,6 +546,7 @@ const allProjects: Project[] = [
   },
   {
     "id": "georank",
+    "source": "https://github.com/c7bc/georank-dashboard",
     "film": "/films/georank.mp4",
     "duration": "01:31",
     "name": "GeoRank",
@@ -567,8 +568,8 @@ const allProjects: Project[] = [
       "en": "Case study"
     },
     "outcome": {
-      "pt": "Demonstração com dados de exemplo e reconstruções identificadas no vídeo.",
-      "en": "The walkthrough uses sample data and labeled reconstructions."
+      "pt": "Demonstração na interface real com dados de exemplo.",
+      "en": "The walkthrough uses the real interface with sample data."
     },
     "stack": [
       "React",
@@ -635,8 +636,8 @@ const allProjects: Project[] = [
       "en": "Case study"
     },
     "outcome": {
-      "pt": "Demonstração com dados de exemplo e reconstruções identificadas no vídeo.",
-      "en": "The walkthrough uses sample data and labeled reconstructions."
+      "pt": "Demonstração na interface real com dados de exemplo.",
+      "en": "The walkthrough uses the real interface with sample data."
     },
     "stack": [
       "Next.js",

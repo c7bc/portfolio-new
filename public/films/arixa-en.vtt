@@ -1,94 +1,78 @@
 WEBVTT
 
-00:00:01.480 --> 00:00:04.402
+00:00:01.480 --> 00:00:06.179
 Arixá explores how to offer AI chat
-through a
+through a straightforward interface.
 
-00:00:04.477 --> 00:00:08.998
-straightforward interface. Someone starts
-a conversation and needs to
+00:00:06.229 --> 00:00:10.862
+Someone starts a conversation and needs
+to understand what is happening
 
-00:00:09.073 --> 00:00:12.928
-understand what is happening while a
-response arrives. I'll
+00:00:10.912 --> 00:00:15.612
+while a response arrives. I'll ask for a
+summary of a fictional brief to
 
-00:00:13.003 --> 00:00:15.659
-ask for a summary of a fictional brief to
-
-00:00:15.734 --> 00:00:18.656
+00:00:15.662 --> 00:00:18.580
 demonstrate the path from question to
 result.
 
-00:00:18.731 --> 00:00:21.991
+00:00:18.731 --> 00:00:23.020
 The starting point is the message
-composer. I describe
+composer. I describe what I want, add
 
-00:00:22.066 --> 00:00:25.018
-what I want, add context, and send. The
-interface
+00:00:23.070 --> 00:00:27.237
+context, and send. The interface needs
+to preserve the question while
 
-00:00:25.093 --> 00:00:28.168
-needs to preserve the question while the
-service is
+00:00:27.287 --> 00:00:31.637
+the service is responding. Here the
+example brief has three details that
 
-00:00:28.243 --> 00:00:31.688
-responding. Here the example brief has
-three details that
-
-00:00:31.763 --> 00:00:34.097
+00:00:31.687 --> 00:00:34.020
 need to come back in an organized form.
 
-00:00:34.172 --> 00:00:37.951
+00:00:34.172 --> 00:00:39.437
 In a conversation, the first answer
-rarely ends the
+rarely ends the discussion. I ask a
 
-00:00:38.026 --> 00:00:41.880
-discussion. I ask a follow-up about the
-deadline and
+00:00:39.487 --> 00:00:44.377
+follow-up about the deadline and keep
+both turns visible. The next
 
-00:00:41.955 --> 00:00:46.186
-keep both turns visible. The next
-question should clearly
+00:00:44.427 --> 00:00:49.766
+question should clearly belong to the
+current conversation. The response
 
-00:00:46.261 --> 00:00:50.418
-belong to the current conversation. The
-response in this
+00:00:49.816 --> 00:00:52.910
+in this segment was prepared for the
+demo.
 
-00:00:50.493 --> 00:00:52.986
-segment was prepared for the demo.
+00:00:53.061 --> 00:00:57.680
+There is also what happens if the
+service is slow or fails. A waiting
 
-00:00:53.061 --> 00:00:55.994
-There is also what happens if the service
-is
+00:00:57.730 --> 00:01:02.552
+state helps set expectations, and the
+composer needs to become available
 
-00:00:56.069 --> 00:00:59.685
-slow or fails. A waiting state helps set
-expectations,
+00:01:02.602 --> 00:01:07.289
+when the attempt ends. That is where the
+user decides whether to wait,
 
-00:00:59.760 --> 00:01:03.171
-and the composer needs to become
-available when the
+00:01:07.339 --> 00:01:09.590
+refine the question, or try again.
 
-00:01:03.246 --> 00:01:06.725
-attempt ends. That is where the user
-decides whether
-
-00:01:06.800 --> 00:01:09.664
-to wait, refine the question, or try
-again.
-
-00:01:09.739 --> 00:01:14.293
+00:01:09.739 --> 00:01:14.758
 The project uses Next.js and TypeScript,
-with sign-in routes
+with sign-in routes and a
 
-00:01:14.368 --> 00:01:17.996
-and a dedicated chat area. The interface
-work is
+00:01:14.808 --> 00:01:19.750
+dedicated chat area. The interface work
+is about making each step
 
-00:01:18.071 --> 00:01:22.239
-about making each step legible: the
-question just sent,
+00:01:19.800 --> 00:01:24.973
+legible: the question just sent, the
+current conversation state, and
 
-00:01:22.314 --> 00:01:26.405
-the current conversation state, and where
-to act next.
+00:01:25.023 --> 00:01:26.355
+where to act next.

@@ -1,106 +1,84 @@
 WEBVTT
 
-00:00:01.480 --> 00:00:04.155
-O Bolão Online é um frontend que organiza
-a
+00:00:01.480 --> 00:00:05.803
+O Bolão Online é um frontend que
+organiza a consulta de concursos e a
 
-00:00:04.230 --> 00:00:07.353
-consulta de concursos e a navegação até
-os bolões.
+00:00:05.853 --> 00:00:10.303
+navegação até os bolões. Eu começo pelo
+que qualquer visitante consegue
 
-00:00:07.428 --> 00:00:11.190
-Eu começo pelo que qualquer visitante
-consegue entender, sem
+00:00:10.353 --> 00:00:14.423
+entender, sem depender de uma conta. O
+exemplo deste vídeo usa um
 
-00:00:11.265 --> 00:00:14.259
-depender de uma conta. O exemplo deste
-vídeo usa
+00:00:14.473 --> 00:00:18.733
+concurso fictício pra explicar onde
+entram o catálogo, as regras e a
 
-00:00:14.334 --> 00:00:17.905
-um concurso fictício pra explicar onde
-entram o catálogo,
+00:00:18.783 --> 00:00:19.620
+identificação.
 
-00:00:17.980 --> 00:00:19.695
-as regras e a identificação.
-
-00:00:19.770 --> 00:00:22.796
+00:00:19.770 --> 00:00:24.118
 Na tela de concursos, a interface reúne
-os tipos
+os tipos de jogo e oferece um
 
-00:00:22.871 --> 00:00:25.509
-de jogo e oferece um lugar pra comparar
-as
-
-00:00:25.584 --> 00:00:28.675
-opções disponíveis. A lista é o ponto de
+00:00:24.168 --> 00:00:28.643
+lugar pra comparar as opções
+disponíveis. A lista é o ponto de
 partida.
 
-00:00:28.750 --> 00:00:31.646
+00:00:28.693 --> 00:00:33.168
 Eu abro um item para ver os detalhes,
-mantenho
+mantenho a referência do concurso
 
-00:00:31.721 --> 00:00:34.941
-a referência do concurso e chego às
-informações que
+00:00:33.218 --> 00:00:36.610
+e chego às informações que ajudam a
+entender a oferta.
 
-00:00:35.016 --> 00:00:36.685
-ajudam a entender a oferta.
-
-00:00:36.760 --> 00:00:40.246
+00:00:36.760 --> 00:00:41.148
 Uma parte importante é a área de
-perguntas frequentes.
+perguntas frequentes. Tem gente que
 
-00:00:40.321 --> 00:00:43.610
-Tem gente que chega querendo entender um
-termo, uma
+00:00:41.198 --> 00:00:45.847
+chega querendo entender um termo, uma
+condição ou o funcionamento de uma
 
-00:00:43.685 --> 00:00:47.303
-condição ou o funcionamento de uma etapa.
-Minha intenção
+00:00:45.897 --> 00:00:50.285
+etapa. Minha intenção com esse caminho
+era dar uma resposta antes de
 
-00:00:47.378 --> 00:00:50.337
-com esse caminho era dar uma resposta
-antes de
-
-00:00:50.412 --> 00:00:52.909
+00:00:50.335 --> 00:00:52.830
 pedir que a pessoa avance pro cadastro.
 
-00:00:52.984 --> 00:00:56.472
-Quando a pessoa decide entrar, o cadastro
-vira um
+00:00:52.984 --> 00:00:58.015
+Quando a pessoa decide entrar, o
+cadastro vira um fluxo separado. Aqui
 
-00:00:56.547 --> 00:00:59.962
-fluxo separado. Aqui eu só mostro a
-passagem pra
+00:00:58.065 --> 00:01:02.443
+eu só mostro a passagem pra essa área
+com dados de exemplo. A
 
-00:01:00.037 --> 00:01:03.452
-essa área com dados de exemplo. A
-dificuldade do
+00:01:02.493 --> 00:01:07.452
+dificuldade do frontend é manter uma
+distinção clara entre o que pode
 
-00:01:03.527 --> 00:01:07.960
-pode ser consultado publicamente e o que
+00:01:07.502 --> 00:01:11.590
+ser consultado publicamente e o que
 precisa de uma conta.
 
-00:01:08.035 --> 00:01:11.668
-pode ser consultado publicamente e o que
-precisa de
+00:01:11.743 --> 00:01:15.542
+O cliente usa Next.js, React e Chakra.
+Na reconstrução, eu mantive o
 
-00:01:11.743 --> 00:01:14.739
-O cliente usa Next.js, React e Chakra. Na
-reconstrução,
+00:01:15.592 --> 00:01:19.618
+foco nas decisões que dão contexto à
+tela. Encontrar um concurso, ler as
 
-00:01:14.814 --> 00:01:17.362
-eu mantive o foco nas decisões que dão
-contexto
+00:01:19.668 --> 00:01:23.298
+regras e saber em que momento a
+interação passa pra conta. Toda a
 
-00:01:17.437 --> 00:01:19.930
-à tela. Encontrar um concurso, ler as
-regras e
-
-00:01:20.005 --> 00:01:23.335
-Toda a sequência é ilustrativa, sem
-aposta ou pagamento real.
-
-00:01:23.410 --> 00:01:26.405
-Toda a sequência é ilustrativa, sem
-aposta ou pagamento
+00:01:23.348 --> 00:01:26.355
+sequência é ilustrativa, sem aposta ou
+pagamento real.

@@ -1,114 +1,96 @@
 WEBVTT
 
-00:00:01.480 --> 00:00:04.676
+00:00:01.480 --> 00:00:06.089
 A Infinity Boost nasceu pra organizar um
-tipo de
+tipo de compra que costumava
 
-00:00:04.751 --> 00:00:09.309
-compra que costumava acontecer em
-mensagens espalhadas. Você procura
+00:00:06.139 --> 00:00:10.614
+acontecer em mensagens espalhadas. Você
+procura um serviço de jogo,
 
-00:00:09.384 --> 00:00:12.307
-um serviço de jogo, compara as opções e
-quer
+00:00:10.664 --> 00:00:15.340
+compara as opções e quer saber em que pé
+está o pedido. Neste vídeo eu
 
-00:00:12.382 --> 00:00:15.169
-saber em que pé está o pedido. Neste
-vídeo
+00:00:15.390 --> 00:00:20.000
+vou passar por esse caminho usando as
+telas do projeto e um pedido de
 
-00:00:15.244 --> 00:00:18.303
-eu vou passar por esse caminho usando as
-telas
+00:00:20.050 --> 00:00:20.540
+exemplo.
 
-00:00:18.378 --> 00:00:20.620
-do projeto e um pedido de exemplo.
-
-00:00:20.695 --> 00:00:23.735
+00:00:20.695 --> 00:00:25.418
 Primeiro eu separo o que a pessoa
-procura. Subir
+procura. Subir de ranque é um serviço.
 
-00:00:23.810 --> 00:00:26.590
-de ranque é um serviço. Comprar uma conta
-ou
+00:00:25.468 --> 00:00:30.059
+Comprar uma conta ou moeda do jogo é
+outra coisa. Essa separação entra
 
-00:00:26.665 --> 00:00:29.770
-moeda do jogo é outra coisa. Essa
-separação entra
-
-00:00:29.845 --> 00:00:33.015
+00:00:30.109 --> 00:00:34.302
 logo no catálogo. Quando eu abro uma
-oferta, quero
+oferta, quero ver o jogo, a
 
-00:00:33.090 --> 00:00:37.233
-de seguir. O histórico do projeto ajuda a
+00:00:34.352 --> 00:00:39.075
+descrição e as condições antes de
+seguir. O histórico do projeto ajuda a
+
+00:00:39.125 --> 00:00:40.600
 reconstruir essa parte.
 
-00:00:37.308 --> 00:00:40.673
-de seguir. O histórico do projeto ajuda a
-reconstruir
-
-00:00:40.748 --> 00:00:44.011
+00:00:40.748 --> 00:00:45.026
 Depois da contratação, a interface muda
-de papel. Em
+de papel. Em vez de oferecer
 
-00:00:44.086 --> 00:00:47.414
-vez de oferecer mais opções, ela precisa
-deixar claro
+00:00:45.076 --> 00:00:49.481
+mais opções, ela precisa deixar claro o
+que já aconteceu e o que vem a
 
-00:00:47.489 --> 00:00:49.468
-o que já aconteceu e o que vem a
-
-00:00:49.543 --> 00:00:52.871
+00:00:49.531 --> 00:00:53.872
 seguir. No exemplo, o pedido passa de
-confirmado para
+confirmado para em andamento. A
 
-00:00:52.946 --> 00:00:56.723
-em andamento. A conversa fica associada
-àquele pedido, então
+00:00:53.922 --> 00:00:58.200
+conversa fica associada àquele pedido,
+então o contexto acompanha os
 
-00:00:56.798 --> 00:00:58.970
-o contexto acompanha os dois lados.
+00:00:58.250 --> 00:00:58.900
+dois lados.
 
-00:00:59.045 --> 00:01:01.287
+00:00:59.045 --> 00:01:03.136
 O cliente foi feito em Next.js. A parte
-de
+de pedidos e catálogo passa pela
 
-00:01:01.362 --> 00:01:03.713
-pedidos e catálogo passa pela API em Go,
-com
+00:01:03.186 --> 00:01:07.276
+API em Go, com PostgreSQL por baixo. A
+conversa usa comunicação em tempo
 
-00:01:03.788 --> 00:01:06.857
-PostgreSQL por baixo. A conversa usa
-comunicação em tempo
-
-00:01:06.932 --> 00:01:09.780
+00:01:07.326 --> 00:01:11.244
 real, e o pagamento tem uma integração
-separada. Essa
+separada. Essa divisão ajuda a
 
-00:01:09.855 --> 00:01:13.586
-conversa como coisas relacionadas, cada
+00:01:11.294 --> 00:01:15.212
+tratar o estado comercial e a conversa
+como coisas relacionadas, cada
+
+00:01:15.262 --> 00:01:16.880
 uma com suas próprias regras.
 
-00:01:13.661 --> 00:01:16.950
-conversa como coisas relacionadas, cada
-uma com suas próprias
+00:01:17.025 --> 00:01:21.441
+O projeto foi encerrado comercialmente.
+O recorte que você viu registra
 
-00:01:17.025 --> 00:01:20.694
-O projeto foi encerrado comercialmente. O
-recorte que você
-
-00:01:20.769 --> 00:01:23.792
-viu registra a interface e ilustra as
-etapas com
-
-00:01:23.867 --> 00:01:27.213
+00:01:21.491 --> 00:01:25.780
+a interface e ilustra as etapas com
 dados fictícios. A decisão que eu
-destacaria é manter
 
-00:01:27.288 --> 00:01:31.215
-depois, ela encontra a informação do
-mesmo lugar onde começou.
+00:01:25.830 --> 00:01:29.932
+destacaria é manter oferta, pedido e
+conversa conectados. Quando a
 
-00:01:31.290 --> 00:01:34.636
-depois, ela encontra a informação do
-mesmo lugar onde
+00:01:29.982 --> 00:01:34.083
+pessoa volta depois, ela encontra a
+informação do mesmo lugar onde
+
+00:01:34.133 --> 00:01:34.586
+começou.

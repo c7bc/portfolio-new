@@ -1,102 +1,80 @@
 WEBVTT
 
-00:00:01.480 --> 00:00:04.738
-O LibertyCoin foi um projeto Web3 com uma
-interface
+00:00:01.480 --> 00:00:06.022
+O LibertyCoin foi um projeto Web3 com
+uma interface de pré-venda. Nesta
 
-00:00:04.813 --> 00:00:08.659
-de pré-venda. Nesta reconstrução visual,
-eu vou mostrar como
+00:00:06.072 --> 00:00:10.486
+reconstrução visual, eu vou mostrar como
+a tela apresenta as fases, o
 
-00:00:08.734 --> 00:00:11.731
-a tela apresenta as fases, o estado da
-carteira
+00:00:10.536 --> 00:00:15.013
+estado da carteira e a revisão de uma
+ação. Os dados são fictícios e a
 
-00:00:11.806 --> 00:00:14.149
-e a revisão de uma ação. Os dados são
+00:00:15.063 --> 00:00:17.730
+sequência é uma demonstração de
+interface.
 
-00:00:14.224 --> 00:00:17.809
-fictícios e a sequência é uma
-demonstração de interface.
-
-00:00:17.884 --> 00:00:20.350
+00:00:17.884 --> 00:00:22.132
 Na abertura eu mostro a fase em destaque
-e
+e as outras fases em sequência.
 
-00:00:20.425 --> 00:00:23.194
-as outras fases em sequência. Esse é um
-detalhe
+00:00:22.182 --> 00:00:26.250
+Esse é um detalhe que parece pequeno,
+mas evita que a pessoa confunda
 
-00:00:23.269 --> 00:00:26.280
-que parece pequeno, mas evita que a
-pessoa confunda
-
-00:00:26.355 --> 00:00:29.184
+00:00:26.300 --> 00:00:30.249
 uma informação antiga com o que a
-interface está
+interface está mostrando agora. O
 
-00:00:29.259 --> 00:00:32.451
-mostrando agora. O progresso que aparece
-aqui serve só
+00:00:30.299 --> 00:00:33.950
+progresso que aparece aqui serve só pra
+ilustrar o componente.
 
-00:00:32.526 --> 00:00:34.024
-pra ilustrar o componente.
-
-00:00:34.099 --> 00:00:37.221
+00:00:34.099 --> 00:00:38.667
 Depois eu abro um estado simulado de
-carteira. A
+carteira. A principal preocupação
 
-00:00:37.296 --> 00:00:41.084
-principal preocupação aqui é tornar o
-estado visível antes
+00:00:38.717 --> 00:00:42.690
+aqui é tornar o estado visível antes de
+qualquer ação. Dá pra
 
-00:00:41.159 --> 00:00:44.414
-de qualquer ação. Dá pra identificar a
-carteira de
+00:00:42.740 --> 00:00:47.176
+identificar a carteira de exemplo, rever
+o resumo e saber qual etapa
 
-00:00:44.489 --> 00:00:47.544
-exemplo, rever o resumo e saber qual
-etapa está
+00:00:47.226 --> 00:00:50.870
+está aberta. Nenhuma dessas telas usa
+uma carteira real.
 
-00:00:47.619 --> 00:00:50.941
-aberta. Nenhuma dessas telas usa uma
-carteira real.
-
-00:00:51.016 --> 00:00:55.449
+00:00:51.016 --> 00:00:57.526
 Na revisão, a interface mantém os dados
-da fase
+da fase e destaca a etapa que
 
-00:00:55.524 --> 00:00:59.476
-e destaca a etapa que viria em seguida.
-Um
+00:00:57.576 --> 00:01:04.277
+viria em seguida. Um estado incompleto
+precisa ficar tão legível quanto
 
-00:00:59.551 --> 00:01:05.231
-estado incompleto precisa ficar tão
-legível quanto um estado
+00:01:04.327 --> 00:01:11.028
+um estado pronto. Aqui eu encerro na
+prévia, sem assinatura, sem compra
 
-00:01:05.306 --> 00:01:10.409
-pronto. Aqui eu encerro na prévia, sem
-assinatura, sem
+00:01:11.078 --> 00:01:13.690
+e sem mudança em blockchain.
 
-00:01:10.484 --> 00:01:13.766
-compra e sem mudança em blockchain.
+00:01:13.841 --> 00:01:16.990
+O repositório usa Next.js no cliente e
+um backend separado com Express e
 
-00:01:13.841 --> 00:01:15.964
-O repositório usa Next.js no cliente e um
-backend
+00:01:17.040 --> 00:01:19.922
+Prisma. A reconstrução serve pra
+explicar o desenho da experiência
 
-00:01:16.039 --> 00:01:18.432
-separado com Express e Prisma. A
-reconstrução serve pra
+00:01:19.972 --> 00:01:22.854
+quando uma integração tem vários
+estados. Fase, carteira e revisão
 
-00:01:18.507 --> 00:01:21.079
-explicar o desenho da experiência quando
-uma integração tem
-
-00:01:21.154 --> 00:01:23.726
-vários estados. Fase, carteira e revisão
-precisam continuar
-
-00:01:23.801 --> 00:01:25.969
-identificáveis enquanto a pessoa passa
-pelo fluxo.
+00:01:22.904 --> 00:01:25.919
+precisam continuar identificáveis
+enquanto a pessoa passa pelo fluxo.

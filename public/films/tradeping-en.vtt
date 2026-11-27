@@ -1,92 +1,77 @@
 WEBVTT
 
-00:00:01.480 --> 00:00:06.442
+00:00:01.480 --> 00:00:06.420
 TradePing, also called TradingAlive in
 the codebase, brings market
 
-00:00:06.517 --> 00:00:10.564
+00:00:06.470 --> 00:00:11.637
 monitoring and alerts into a mobile
-interface. I start
+interface. I start with the guest
 
-00:00:10.639 --> 00:00:14.075
-with the guest view that runs in Flutter.
-Then
+00:00:11.687 --> 00:00:16.325
+view that runs in Flutter. Then I use
+simulated data to show a
 
-00:00:14.150 --> 00:00:17.433
-I use simulated data to show a watchlist,
-an
+00:00:16.375 --> 00:00:20.030
+watchlist, an alert rule, and the app’s
+response.
 
-00:00:17.508 --> 00:00:20.104
-alert rule, and the app’s response.
-
-00:00:20.179 --> 00:00:23.083
+00:00:20.179 --> 00:00:25.628
 The first path is from the list to an
+asset. The screen moves from an
 
-00:00:23.158 --> 00:00:27.189
-asset. The screen moves from an overview
-to details
+00:00:25.678 --> 00:00:31.127
+overview to details for one item. The
+identifier and chart series are
 
-00:00:27.264 --> 00:00:31.134
-for one item. The identifier and chart
-series are
-
-00:00:31.209 --> 00:00:35.562
+00:00:31.177 --> 00:00:36.467
 fictional. The important part is knowing
-which item you
+which item you are viewing
 
-00:00:35.637 --> 00:00:38.379
-are viewing before creating a rule.
+00:00:36.517 --> 00:00:38.300
+before creating a rule.
 
-00:00:38.454 --> 00:00:41.468
+00:00:38.454 --> 00:00:43.084
 I now simulate a price alert above a
-threshold.
+threshold. I want to see the asset,
 
-00:00:41.543 --> 00:00:44.754
-I want to see the asset, comparison
-direction, and
+00:00:43.134 --> 00:00:47.245
+comparison direction, and threshold
+together. When the interface
 
-00:00:44.829 --> 00:00:48.763
-threshold together. When the interface
-summarizes the rule in
+00:00:47.295 --> 00:00:51.925
+summarizes the rule in one sentence, it
+is easier to spot a wrong number
 
-00:00:48.838 --> 00:00:51.523
-one sentence, it is easier to spot a
-wrong
+00:00:51.975 --> 00:00:53.550
+or an inverted condition.
 
-00:00:51.598 --> 00:00:53.626
-number or an inverted condition.
-
-00:00:53.701 --> 00:00:57.188
+00:00:53.701 --> 00:00:58.716
 After confirming the rule in the demo,
-the alert
+the alert appears in the list.
 
-00:00:57.263 --> 00:01:00.897
-appears in the list. That feedback
-matters as much
+00:00:58.766 --> 00:01:03.927
+That feedback matters as much as the
+form. People see their settings in
 
-00:01:00.972 --> 00:01:04.236
-as the form. People see their settings in
-the
+00:01:03.977 --> 00:01:09.212
+the list and can return to the asset
+context. The sample notification is
 
-00:01:04.311 --> 00:01:07.574
-list and can return to the asset context.
-The
+00:01:09.262 --> 00:01:10.240
+simulated too.
 
-00:01:07.649 --> 00:01:10.319
-sample notification is simulated too.
-
-00:01:10.394 --> 00:01:14.092
+00:01:10.394 --> 00:01:15.041
 The client uses Flutter and Dart. The
-repository also
+repository also includes an alert
 
-00:01:14.167 --> 00:01:19.145
-includes an alert service, WebSocket
-communication, and a notifications
+00:01:15.091 --> 00:01:19.673
+service, WebSocket communication, and a
+notifications integration. The
 
-00:01:19.220 --> 00:01:23.416
-to a screen that makes sense to the
-person who set the rule.
+00:01:19.723 --> 00:01:24.304
+idea is to deliver event information
+back to a screen that makes sense
 
-00:01:23.491 --> 00:01:26.405
-to a screen that makes sense to the
-person
+00:01:24.354 --> 00:01:26.355
+to the person who set the rule.

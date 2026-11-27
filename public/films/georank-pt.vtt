@@ -1,109 +1,90 @@
 WEBVTT
 
-00:00:01.480 --> 00:00:04.012
+00:00:01.480 --> 00:00:05.677
 O GeoRank parte de uma pergunta que eu
-acho
+acho bem prática. Se alguém pede
 
-00:00:04.087 --> 00:00:06.801
-bem prática. Se alguém pede à IA uma
-indicação
+00:00:05.727 --> 00:00:09.985
+à IA uma indicação de ferramentas numa
+categoria, a sua marca aparece? O
 
-00:00:06.876 --> 00:00:10.014
-de ferramentas numa categoria, a sua
-marca aparece? O
-
-00:00:10.089 --> 00:00:13.288
+00:00:10.035 --> 00:00:14.172
 projeto organiza essa pesquisa no tempo.
-Vou mostrar o
+Vou mostrar o painel e usar a
 
-00:00:13.363 --> 00:00:16.198
-painel e usar a marca fictícia Estúdio
-Norte pra
-
-00:00:16.273 --> 00:00:18.320
+00:00:14.222 --> 00:00:18.240
+marca fictícia Estúdio Norte pra
 explicar como eu leria o resultado.
 
-00:00:18.395 --> 00:00:21.708
+00:00:18.395 --> 00:00:22.343
 Eu começo delimitando o que quero
-acompanhar. Um domínio
+acompanhar. Um domínio identifica a
 
-00:00:21.783 --> 00:00:24.915
-identifica a marca e as palavras ou
-perguntas definem
+00:00:22.393 --> 00:00:26.456
+marca e as palavras ou perguntas definem
+a pesquisa. Quanto mais aberto
 
-00:00:24.990 --> 00:00:28.182
-a pesquisa. Quanto mais aberto o recorte,
-mais difícil
+00:00:26.506 --> 00:00:30.570
+o recorte, mais difícil interpretar a
+comparação. Aqui eu acompanho uma
 
-00:00:28.257 --> 00:00:32.296
-sobre software de gestão, mantendo o
-mesmo recorte entre as rodadas.
+00:00:30.620 --> 00:00:34.625
+pergunta específica sobre software de
+gestão, mantendo o mesmo recorte
 
-00:00:32.371 --> 00:00:35.685
-sobre software de gestão, mantendo o
-mesmo recorte entre
+00:00:34.675 --> 00:00:35.610
+entre as rodadas.
 
-00:00:35.760 --> 00:00:38.645
+00:00:35.760 --> 00:00:40.423
 O indicador dá uma noção geral, mas eu
-quero
+quero poder abrir o que está por
 
-00:00:38.720 --> 00:00:41.335
-poder abrir o que está por trás dele. Na
+00:00:40.473 --> 00:00:44.936
+trás dele. Na área de menções, faz
+diferença saber qual pergunta foi
 
-00:00:41.410 --> 00:00:44.968
-área de menções, faz diferença saber qual
-pergunta foi
-
-00:00:45.043 --> 00:00:47.928
+00:00:44.986 --> 00:00:49.649
 feita, em que rodada apareceu a marca e
-qual
+qual foi o trecho. Assim dá pra
 
-00:00:48.003 --> 00:00:51.157
-foi o trecho. Assim dá pra discutir a
-observação
+00:00:49.699 --> 00:00:53.100
+discutir a observação usando o registro
+da resposta.
 
-00:00:51.232 --> 00:00:53.175
-usando o registro da resposta.
-
-00:00:53.250 --> 00:00:56.813
+00:00:53.250 --> 00:00:57.329
 Daí entram concorrentes e relatórios. Eu
-comparo marcas dentro
+comparo marcas dentro do mesmo
 
-00:00:56.888 --> 00:00:59.572
-do mesmo recorte e organizo o que
-encontrei pra
+00:00:57.379 --> 00:01:01.284
+recorte e organizo o que encontrei pra
+compartilhar com a equipe. As
 
-00:00:59.647 --> 00:01:02.976
-compartilhar com a equipe. As contagens
-que aparecem neste
+00:01:01.334 --> 00:01:05.414
+contagens que aparecem neste exemplo são
+de demonstração. Na interface,
 
-00:01:03.051 --> 00:01:06.204
-exemplo são de demonstração. Na
-interface, eu quero que
+00:01:05.464 --> 00:01:09.601
+eu quero que a origem de uma mudança
+fique tão fácil de encontrar quanto
 
-00:01:06.279 --> 00:01:08.669
-a origem de uma mudança fique tão fácil
-de
+00:01:09.651 --> 00:01:10.590
+o próprio número.
 
-00:01:08.744 --> 00:01:10.664
-encontrar quanto o próprio número.
-
-00:01:10.739 --> 00:01:13.801
+00:01:10.739 --> 00:01:14.592
 O dashboard em React reúne domínios,
-palavras, menções e
+palavras, menções e relatórios. O
 
-00:01:13.876 --> 00:01:17.442
-relatórios. O valor dessa organização
-aparece quando alguém volta
+00:01:14.642 --> 00:01:18.271
+valor dessa organização aparece quando
+alguém volta ao painel dias
 
-00:01:17.517 --> 00:01:20.691
-ao painel dias depois e consegue
-reconstruir o raciocínio.
+00:01:18.321 --> 00:01:21.616
+depois e consegue reconstruir o
+raciocínio. Ela vê o que foi
 
-00:01:20.766 --> 00:01:23.268
-Ela vê o que foi acompanhado, abre a
-evidência
+00:01:21.666 --> 00:01:25.630
+acompanhado, abre a evidência e entende
+por que aquela observação entrou
 
-00:01:23.343 --> 00:01:26.405
-e entende por que aquela observação
-entrou no relatório.
+00:01:25.680 --> 00:01:26.355
+no relatório.

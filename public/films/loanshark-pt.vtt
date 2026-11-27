@@ -1,106 +1,80 @@
 WEBVTT
 
-00:00:01.480 --> 00:00:04.525
+00:00:01.480 --> 00:00:05.396
 O LoanShark foi um projeto Web3 com uma
-interface
+interface de ativos e
 
-00:00:04.600 --> 00:00:07.517
-de ativos e empréstimos. Vou mostrar a
-home que
+00:00:05.446 --> 00:00:09.818
+empréstimos. Vou mostrar a home que
+existe no código e reconstruir o
 
-00:00:07.592 --> 00:00:10.764
-existe no código e reconstruir o fluxo de
-navegação
+00:00:09.868 --> 00:00:14.304
+fluxo de navegação com dados fictícios.
+O ponto técnico é como a tela
 
-00:00:10.839 --> 00:00:14.838
-tela muda quando a carteira passa de
+00:00:14.354 --> 00:00:18.140
+muda quando a carteira passa de
 desconectada pra conectada.
 
-00:00:14.913 --> 00:00:18.213
-tela muda quando a carteira passa de
-desconectada pra
-
-00:00:18.288 --> 00:00:20.893
+00:00:18.288 --> 00:00:22.544
 A conexão da carteira é um estado que
-afeta
+afeta várias áreas da interface.
 
-00:00:20.968 --> 00:00:24.633
-várias áreas da interface. Na entrada, eu
-consigo reconhecer
+00:00:22.594 --> 00:00:26.727
+Na entrada, eu consigo reconhecer o
+marketplace e a seção de ativos.
 
-00:00:24.708 --> 00:00:27.375
-o marketplace e a seção de ativos. Quando
-eu
+00:00:26.777 --> 00:00:30.972
+Quando eu abro a carteira de exemplo,
+fica claro qual contexto a tela
 
-00:00:27.450 --> 00:00:30.616
-abro a carteira de exemplo, fica claro
-qual contexto
+00:00:31.022 --> 00:00:35.340
+passou a usar. Os endereços aqui são só
+identificadores demonstrativos.
 
-00:00:30.691 --> 00:00:33.296
-a tela passou a usar. Os endereços aqui
-são
-
-00:00:33.371 --> 00:00:35.416
-só identificadores demonstrativos.
-
-00:00:35.491 --> 00:00:38.007
+00:00:35.491 --> 00:00:39.186
 Na lista de ativos, eu olho primeiro o
-item
+item e só depois abro os
 
-00:00:38.082 --> 00:00:40.839
-e só depois abro os detalhes. Isso é
-importante
+00:00:39.236 --> 00:00:43.346
+detalhes. Isso é importante porque o que
+aparece no cartão precisa ter
 
-00:00:40.914 --> 00:00:44.334
-porque o que aparece no cartão precisa
-ter correspondência
+00:00:43.396 --> 00:00:47.625
+correspondência com o que aparece no
+painel. Nesta demonstração eu deixo
 
-00:00:44.409 --> 00:00:47.347
-com o que aparece no painel. Nesta
-demonstração eu
+00:00:47.675 --> 00:00:51.370
+a ficha do ativo aberta tempo suficiente
+pra ver essa passagem.
 
-00:00:47.422 --> 00:00:50.360
-deixo a ficha do ativo aberta tempo
-suficiente pra
-
-00:00:50.435 --> 00:00:51.445
-ver essa passagem.
-
-00:00:51.520 --> 00:00:54.654
+00:00:51.520 --> 00:00:55.877
 A próxima tela simula as informações que
-a pessoa
+a pessoa revisaria antes de
 
-00:00:54.729 --> 00:00:57.863
-revisaria antes de iniciar uma ação. O
-ponto aqui
+00:00:55.927 --> 00:01:00.544
+iniciar uma ação. O ponto aqui é deixar
+claro qual ativo foi selecionado
 
-00:00:57.938 --> 00:01:01.007
-é deixar claro qual ativo foi selecionado
-e qual
+00:01:00.594 --> 00:01:05.146
+e qual etapa está aberta. Eu paro na
+revisão, com a carteira fictícia e
 
-00:01:01.082 --> 00:01:03.888
-etapa está aberta. Eu paro na revisão,
-com a
+00:01:05.196 --> 00:01:07.090
+sem enviar qualquer transação.
 
-00:01:03.963 --> 00:01:07.163
-carteira fictícia e sem enviar qualquer
-transação.
-
-00:01:07.238 --> 00:01:10.605
+00:01:07.238 --> 00:01:12.194
 O cliente usa Next.js e React. O backend
-tem
+tem Express e integrações com
 
-00:01:10.680 --> 00:01:14.829
-Express e integrações com Supabase e
-Solana no código.
+00:01:12.244 --> 00:01:16.986
+Supabase e Solana no código. Eu
+apresento esse case pelo desafio de
 
-00:01:14.904 --> 00:01:19.209
-Eu apresento esse case pelo desafio de
-interface. Quando
+00:01:17.036 --> 00:01:21.992
+interface. Quando vários estados mudam
+juntos, o usuário ainda precisa
 
-00:01:19.284 --> 00:01:23.276
-o que a tela recebeu e qual ação estaria
-disponível.
-
-00:01:23.351 --> 00:01:26.405
-o que a tela recebeu e qual ação estaria
+00:01:22.042 --> 00:01:26.355
+entender o que a tela recebeu e qual
+ação estaria disponível.

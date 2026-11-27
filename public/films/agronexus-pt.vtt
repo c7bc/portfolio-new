@@ -1,108 +1,91 @@
 WEBVTT
 
-00:00:01.480 --> 00:00:05.046
+00:00:01.480 --> 00:00:05.784
 No AgroNexus, eu trabalhei numa ideia
-simples de explicar.
+simples de explicar. Uma fazenda
 
-00:00:05.121 --> 00:00:07.745
-Uma fazenda tem o talhão, o que precisa
-ser
+00:00:05.834 --> 00:00:10.137
+tem o talhão, o que precisa ser feito
+nele e o material necessário pro
 
-00:00:07.820 --> 00:00:10.946
-feito nele e o material necessário pro
-trabalho. Se
+00:00:10.187 --> 00:00:14.491
+trabalho. Se cada detalhe fica num
+lugar, a equipe precisa juntar tudo
 
-00:00:11.021 --> 00:00:14.210
-cada detalhe fica num lugar, a equipe
-precisa juntar
-
-00:00:14.285 --> 00:00:16.721
-tudo antes de agir. Aqui eu vou usar uma
-
-00:00:16.796 --> 00:00:19.358
+00:00:14.541 --> 00:00:18.907
+antes de agir. Aqui eu vou usar uma
 fazenda fictícia pra percorrer esse
+
+00:00:18.957 --> 00:00:19.280
 fluxo.
 
-00:00:19.433 --> 00:00:22.410
+00:00:19.433 --> 00:00:24.360
 Eu começo pelo mapa de trabalho, na área
-de
+de lavoura. Um talhão serve de
 
-00:00:22.485 --> 00:00:26.102
-lavoura. Um talhão serve de referência
-pra cultura e
+00:00:24.410 --> 00:00:29.337
+referência pra cultura e pras
+atividades. No exemplo, abro o Talhão
+Sul
 
-00:00:26.177 --> 00:00:29.509
-pras atividades. No exemplo, abro o
-Talhão Sul e
+00:00:29.387 --> 00:00:34.033
+e localizo uma vistoria programada. Isso
+ajuda a entender qual área
 
-00:00:29.584 --> 00:00:33.769
-localizo uma vistoria programada. Isso
-ajuda a entender qual
+00:00:34.083 --> 00:00:38.800
+exige atenção sem ter que interpretar
+uma lista genérica de tarefas.
 
-00:00:33.844 --> 00:00:37.460
-área exige atenção sem ter que
-interpretar uma lista
-
-00:00:37.535 --> 00:00:38.880
-genérica de tarefas.
-
-00:00:38.955 --> 00:00:41.303
+00:00:38.955 --> 00:00:43.781
 Aí eu olho a agenda e o estoque. A
+agenda responde quando a atividade
 
-00:00:41.378 --> 00:00:45.508
-agenda responde quando a atividade está
-prevista. O estoque
+00:00:43.831 --> 00:00:48.586
+está prevista. O estoque mostra o que
+está disponível e o que já foi
 
-00:00:45.583 --> 00:00:48.288
-mostra o que está disponível e o que já
+00:00:48.636 --> 00:00:53.391
+movimentado. No exemplo, eu comparo o
+material planejado com o saldo
 
-00:00:48.363 --> 00:00:52.565
-foi movimentado. No exemplo, eu comparo o
-material planejado
+00:00:53.441 --> 00:00:58.055
+mostrado no painel. As quantidades aqui
+só servem pra demonstrar a
 
-00:00:52.640 --> 00:00:56.200
-com o saldo mostrado no painel. As
-quantidades aqui
+00:00:58.105 --> 00:00:58.620
+leitura.
 
-00:00:56.275 --> 00:00:58.694
-só servem pra demonstrar a leitura.
+00:00:58.769 --> 00:01:02.246
+O projeto também reserva áreas pra
+clima, irrigação e relatórios. Essas
 
-00:00:58.769 --> 00:01:01.425
-O projeto também reserva áreas pra clima,
-irrigação e
+00:01:02.296 --> 00:01:05.574
+informações têm ritmos diferentes. Uma
+vistoria muda por decisão da
 
-00:01:01.500 --> 00:01:05.031
-relatórios. Essas informações têm ritmos
-diferentes. Uma vistoria muda
+00:01:05.624 --> 00:01:09.001
+equipe, enquanto uma previsão muda com
+dados novos. Na interface, faz
 
-00:01:05.106 --> 00:01:07.762
-por decisão da equipe, enquanto uma
-previsão muda com
+00:01:09.051 --> 00:01:12.131
+sentido preservar o contexto de cada
+origem e deixar claro qual
 
-00:01:07.837 --> 00:01:11.265
-de cada origem e deixar claro qual
+00:01:12.181 --> 00:01:13.770
 informação está sendo consultada.
 
-00:01:11.340 --> 00:01:13.841
-de cada origem e deixar claro qual
-informação está
-
-00:01:13.916 --> 00:01:17.184
+00:01:13.916 --> 00:01:18.344
 O frontend usa Next.js e TypeScript. O
-backend em
+backend em Go organiza as
 
-00:01:17.259 --> 00:01:21.209
-Go organiza as operações por domínio,
-como estoque, lavoura
+00:01:18.394 --> 00:01:23.381
+operações por domínio, como estoque,
+lavoura e atividade. Eu gosto desse
 
-00:01:21.284 --> 00:01:24.757
-e atividade. Eu gosto desse projeto
-porque a divisão
+00:01:23.431 --> 00:01:28.419
+projeto porque a divisão da API aparece
+na prática. A pessoa abre a área
 
-00:01:24.832 --> 00:01:29.328
-área certa, entende o estado do trabalho
-e encontra a próxima ação.
-
-00:01:29.403 --> 00:01:32.807
-área certa, entende o estado do trabalho
-e encontra
+00:01:28.469 --> 00:01:32.757
+certa, entende o estado do trabalho e
+encontra a próxima ação.

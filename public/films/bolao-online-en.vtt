@@ -1,82 +1,67 @@
 WEBVTT
 
-00:00:01.480 --> 00:00:05.341
-Bolão Online is a frontend that organizes
-draws and
+00:00:01.480 --> 00:00:06.398
+Bolão Online is a frontend that
+organizes draws and navigation to
 
-00:00:05.416 --> 00:00:09.045
-navigation to betting pools. I start with
-what a
+00:00:06.448 --> 00:00:11.901
+betting pools. I start with what a
+visitor can understand before signing
 
-00:00:09.120 --> 00:00:13.907
-visitor can understand before signing in.
-This walkthrough uses
+00:00:11.951 --> 00:00:17.327
+in. This walkthrough uses a fictional
+draw to show where the catalogue,
 
-00:00:13.982 --> 00:00:17.920
-a fictional draw to show where the
-catalogue, rules,
+00:00:17.377 --> 00:00:19.620
+rules, and identification fit.
 
-00:00:17.995 --> 00:00:19.695
-and identification fit.
+00:00:19.770 --> 00:00:25.627
+The draws page brings together game
+types and gives visitors a place to
 
-00:00:19.770 --> 00:00:23.985
-The draws page brings together game types
-and gives
+00:00:25.677 --> 00:00:31.618
+compare the available options. I open a
+listing, keep the draw reference
 
-00:00:24.060 --> 00:00:28.358
-visitors a place to compare the available
-options. I
+00:00:31.668 --> 00:00:36.610
+in view, and get the details needed to
+understand the offer.
 
-00:00:28.433 --> 00:00:32.395
-open a listing, keep the draw reference
-in view,
-
-00:00:32.470 --> 00:00:36.685
-and get the details needed to understand
-the offer.
-
-00:00:36.760 --> 00:00:41.908
+00:00:36.760 --> 00:00:41.875
 The frequently asked questions are
 important. Some visitors arrive
 
-00:00:41.983 --> 00:00:45.786
+00:00:41.925 --> 00:00:47.274
 wanting to understand a term, a
-condition, or how
+condition, or how one step works. The
 
-00:00:45.861 --> 00:00:48.873
-one step works. The aim is to give them
+00:00:47.324 --> 00:00:52.830
+aim is to give them an answer before
+they move to account registration.
 
-00:00:48.948 --> 00:00:52.909
-an answer before they move to account
-registration.
-
-00:00:52.984 --> 00:00:58.602
+00:00:52.984 --> 00:00:59.584
 When someone decides to sign in, account
-registration becomes
+registration becomes a separate
 
-00:00:58.677 --> 00:01:03.175
-a separate flow. Here I show the
-transition using
+00:00:59.634 --> 00:01:06.049
+flow. Here I show the transition using
+sample data. The frontend needs
 
-00:01:03.250 --> 00:01:08.215
-sample data. The frontend needs to
-distinguish what is
+00:01:06.099 --> 00:01:11.590
+to distinguish what is public from what
+requires an account.
 
-00:01:08.290 --> 00:01:11.668
-public from what requires an account.
-
-00:01:11.743 --> 00:01:15.926
+00:01:11.743 --> 00:01:15.837
 The frontend uses Next.js, React, and
 Chakra. This reconstruction
 
-00:01:16.001 --> 00:01:19.135
+00:01:15.887 --> 00:01:20.426
 focuses on finding a draw, reading the
-rules, and
+rules, and understanding when the
 
-00:01:19.210 --> 00:01:23.065
-whole sequence is illustrative, with no
-real bet or payment.
+00:01:20.476 --> 00:01:24.889
+flow moves to account access. The whole
+sequence is illustrative, with
 
-00:01:23.140 --> 00:01:26.405
-whole sequence is illustrative, with no
-real bet or
+00:01:24.939 --> 00:01:26.355
+no real bet or payment.

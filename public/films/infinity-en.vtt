@@ -1,95 +1,81 @@
 WEBVTT
 
-00:00:01.480 --> 00:00:04.941
+00:00:01.480 --> 00:00:06.455
 Infinity Boost was built to organize a
-kind of
+kind of purchase that often
 
-00:00:05.016 --> 00:00:09.860
-purchase that often happened across
-scattered messages. You look
+00:00:06.505 --> 00:00:11.480
+happened across scattered messages. You
+look for a gaming service,
 
-00:00:09.935 --> 00:00:13.703
-for a gaming service, compare options,
-and want to
+00:00:11.530 --> 00:00:16.809
+compare options, and want to know where
+the order stands. Here is that
 
-00:00:13.778 --> 00:00:17.469
-know where the order stands. Here is that
-journey
+00:00:16.859 --> 00:00:20.540
+journey using project screens and a
+sample order.
 
-00:00:17.544 --> 00:00:20.620
-using project screens and a sample order.
+00:00:20.695 --> 00:00:26.115
+First, I separate what people are
+looking for. Ranking up is a service.
 
-00:00:20.695 --> 00:00:24.817
-First, I separate what people are looking
-for. Ranking
+00:00:26.165 --> 00:00:31.663
+Buying an account or in-game currency is
+a different task. The catalogue
 
-00:00:24.892 --> 00:00:28.314
-up is a service. Buying an account or in-
-game
+00:00:31.713 --> 00:00:36.594
+makes that distinction early. An offer
+should show the game, its
 
-00:00:28.389 --> 00:00:32.512
-currency is a different task. The
-catalogue makes that
+00:00:36.644 --> 00:00:40.600
+description, and the terms before
+someone continues.
 
-00:00:32.587 --> 00:00:36.631
-distinction early. An offer should show
-the game, its
-
-00:00:36.706 --> 00:00:40.673
-description, and the terms before someone
-continues.
-
-00:00:40.748 --> 00:00:44.478
+00:00:40.748 --> 00:00:45.702
 After a purchase, the interface has a
-different job.
+different job. It needs to show
 
-00:00:44.553 --> 00:00:47.626
-It needs to show what has happened and
-what
+00:00:45.752 --> 00:00:50.851
+what has happened and what comes next.
+In this example, the order moves
 
-00:00:47.701 --> 00:00:51.212
-comes next. In this example, the order
-moves from
+00:00:50.901 --> 00:00:55.854
+from confirmed to in progress. The
+conversation stays attached to the
 
-00:00:51.287 --> 00:00:55.603
-confirmed to in progress. The
-conversation stays attached to
-
-00:00:55.678 --> 00:00:58.970
-the order so both sides keep the same
+00:00:55.904 --> 00:00:58.900
+order so both sides keep the same
 context.
 
-00:00:59.045 --> 00:01:02.650
+00:00:59.045 --> 00:01:03.810
 The client uses Next.js. Orders and
-catalogue data go
+catalogue data go through a Go API
 
-00:01:02.725 --> 00:01:06.329
-through a Go API backed by PostgreSQL.
-Messaging uses
+00:01:03.860 --> 00:01:08.419
+backed by PostgreSQL. Messaging uses
+real-time communication, while
 
-00:01:06.404 --> 00:01:11.049
-real-time communication, while payments
-have a separate integration.
-
-00:01:11.124 --> 00:01:15.284
+00:01:08.469 --> 00:01:13.028
+payments have a separate integration.
 That keeps business state and
-conversation related, with each
 
-00:01:15.359 --> 00:01:16.950
+00:01:13.078 --> 00:01:16.880
+conversation related, with each
 following its own rules.
 
-00:01:17.025 --> 00:01:21.793
+00:01:17.025 --> 00:01:21.778
 The commercial project was discontinued.
 This walkthrough records the
 
-00:01:21.868 --> 00:01:26.004
+00:01:21.828 --> 00:01:26.720
 interface and illustrates the steps with
-fictional data. The
+fictional data. The decision I
 
-00:01:26.079 --> 00:01:30.846
-and conversation connected so people can
-pick up where they left off.
+00:01:26.770 --> 00:01:31.662
+would highlight is keeping the offer,
+order, and conversation connected
 
-00:01:30.921 --> 00:01:34.636
-and conversation connected so people can
-pick up where
+00:01:31.712 --> 00:01:34.586
+so people can pick up where they left
+off.
